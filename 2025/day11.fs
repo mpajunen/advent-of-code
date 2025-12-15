@@ -5,12 +5,7 @@ let parseRow (row: string) =
 
     parts[0], parts[1].Split " "
 
-let rec getOutPathCount paths =
-    function
-    | "out" -> 1
-    | current -> Map.find current paths |> Array.sumBy (getOutPathCount paths)
-
-let getDevicePathCount paths =
+let getPathCount paths =
     let getCount recur (dac, fft) =
         function
         | "out" -> if dac && fft then 1L else 0L
@@ -19,15 +14,13 @@ let getDevicePathCount paths =
 
             Map.find current paths |> Array.sumBy (recur (newDac, newFft))
 
-    let getCountMemo = Func.memoizeRec2 getCount
-
-    getCountMemo (false, false)
+    Func.memoizeRec2 getCount
 
 let solve =
     DayUtils.solveDay (fun input ->
         let paths = input |> Array.map parseRow |> Map.ofArray
 
-        let result1 = getOutPathCount paths "you"
-        let result2 = getDevicePathCount paths "svr"
+        let result1 = getPathCount paths (true, true) "you"
+        let result2 = getPathCount paths (false, false) "svr"
 
         result1, result2, 696, 473741288064360L)
