@@ -1,5 +1,7 @@
 import copy
 import os
+import re
+import sys
 import time
 
 
@@ -44,20 +46,50 @@ def process_table(
     return process_list(rows, check_row, modify_row)
 
 
-def solve_day(data, *parts):
-    for part in parts:
-        solve_part(copy.copy(data), part)
+def read_answers(day):
+    """
+    Expected answers from `input/answers.txt`, where each line is `<day>: <part1> [<part2>]`,
+    with `-` as a placeholder for an unknown answer.
+    """
+    filename = os.path.join(os.path.dirname(__file__), '../../input/answers.txt')
+    if not os.path.exists(filename):
+        return []
+    with open(filename) as f:
+        for line in f.read().splitlines():
+            line_day, _, answers = line.partition(':')
+            if line_day.strip() == str(day):
+                return [None if a == '-' else a for a in answers.split()]
+    return []
 
 
-def solve_part(data, part):
+def get_day():
+    match = re.search(r'day(\d+)\.py$', sys.argv[0])
+    return int(match.group(1))
+
+
+def solve_day(data, *solvers):
+    """
+    Run each solver on a copy of the data. A solver returning a tuple solves several parts at once.
+    The results are checked against the answers recorded for the day of the running script.
+    """
+    answers = iter(read_answers(get_day()))
+
+    for solve in solvers:
+        solve_part(copy.copy(data), solve, answers)
+
+
+def solve_part(data, solve, answers):
     start_time = time.time()
-    solve, expected = part
     result = solve(data)
 
     print('')
     print(result)
     print('  @ %f seconds' % (time.time() - start_time))
 
-    if expected:
-        assert result == expected, 'Expected "%s" but the result was "%s".' % (expected, result)
-        print('  expected result')
+    for part_result in result if isinstance(result, tuple) else (result,):
+        expected = next(answers, None)
+        if expected is None:
+            print('  no answer recorded')
+        else:
+            assert str(part_result) == expected, 'Expected "%s" but the result was "%s".' % (expected, part_result)
+            print('  expected result')

@@ -39,5 +39,5 @@ export default rows => {
   const result1 = Math.max(...Object.values(areaSizes))
   const result2 = totalsGrid.values().filter(v => v <= TOTAL_LIMIT).length
 
-  return [result1, result2, 4011, 46054]
+  return [result1, result2]
 }

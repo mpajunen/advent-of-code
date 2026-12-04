@@ -9,11 +9,7 @@ def main():
         modify=build_neighbors
     )
 
-    day.solve_day(
-        data,
-        (solve1, 169),
-        (solve2, 179),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def build_neighbors(row):

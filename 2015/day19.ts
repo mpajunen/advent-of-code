@@ -43,5 +43,5 @@ export default (rows: string[]) => {
     replacements.map(r => [r[1], r[0]]),
   )
 
-  return [result1, result2, 518, 200]
+  return [result1, result2]
 }

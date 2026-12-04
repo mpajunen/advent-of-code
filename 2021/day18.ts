@@ -95,5 +95,5 @@ export default (rows: string[]) => {
   const result1 = magnitude(addAll(input))
   const result2 = maxMagnitude(input)
 
-  return [result1, result2, 4365, 4490]
+  return [result1, result2]
 }

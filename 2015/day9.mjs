@@ -23,5 +23,5 @@ export default rows => {
 
   const limits = utils.getPermutationMinMax(perms, distances)
 
-  return [limits.min, limits.max, 141, 736]
+  return [limits.min, limits.max]
 }

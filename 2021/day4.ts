@@ -43,5 +43,5 @@ export default (rows: string[]) => {
   const result1 = List.minBy(v => v.drawn, scores)[0].score
   const result2 = List.maxBy(v => v.drawn, scores)[0].score
 
-  return [result1, result2, 35670, 22704]
+  return [result1, result2]
 }

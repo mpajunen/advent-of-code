@@ -221,5 +221,5 @@ export default (rows: string[]) => {
     followPath(map, path, initial, createCubeWrap(map, example)),
   )
 
-  return [result1, result2, 89224, 136182]
+  return [result1, result2]
 }

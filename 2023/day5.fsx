@@ -79,6 +79,6 @@ let solve (input: string array) =
         |> List.map (fun c -> { Start = c[0]; End = c[0] + c[1] })
         |> findLocationMin
 
-    result1, result2, 346433842L, 60294664L
+    result1, result2
 
 DayUtils.runDay solve

@@ -32,5 +32,5 @@ const toSnafu = (decimal: number) => {
 export default (rows: string[]) => {
   const result1 = toSnafu(Num.sum(rows.map(toDecimal)))
 
-  return [result1, undefined, '2011-=2=-1020-1===-1', undefined]
+  return [result1]
 }

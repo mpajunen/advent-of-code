@@ -26,11 +26,7 @@ new_direction = {(state, direction): direction.turn(turns[state])
 def main():
     data = day.read_input(22, char_split=True)
 
-    day.solve_day(
-        data,
-        (solve1, 5182),
-        (solve2, 2512008),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def solve1(incoming, burst_count=10000):

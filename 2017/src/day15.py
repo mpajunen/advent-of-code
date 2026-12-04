@@ -9,11 +9,7 @@ def main():
     raw_data = day.read_input(15)
     data = [row.pop() for row in raw_data]
 
-    day.solve_day(
-        data,
-        (solve1, 577),
-        (solve2, 316),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def solve1(incoming):

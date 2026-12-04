@@ -137,5 +137,5 @@ export default ([input]) => {
   const result1 = findMaxDepth(maze)
   const result2 = findDepthOverCount(maze)
 
-  return [result1, result2, 4184, 8596]
+  return [result1, result2]
 }

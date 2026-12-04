@@ -39,5 +39,5 @@ export default (rows: string[]) => {
   const result1 = Num.sum(getCoordinates(mix(start, 1)))
   const result2 = Num.sum(getCoordinates(mix(decrypt(start), 10)))
 
-  return [result1, result2, 10707, 2488332343098]
+  return [result1, result2]
 }

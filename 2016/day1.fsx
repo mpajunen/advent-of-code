@@ -32,6 +32,6 @@ let solve (input: string array) =
     let result1 = locations |> Array.last |> Vec.length
     let result2 = locations |> Array.pairwise |> findIntersection |> Vec.length
 
-    result1, result2, 246, 124
+    result1, result2
 
 DayUtils.runDay solve

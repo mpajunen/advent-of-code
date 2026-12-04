@@ -91,5 +91,5 @@ export default (rows: string[]) => {
   const result1 = solve(params, 'max')
   const result2 = solve(params, 'min')
 
-  return [result1, result2, 41299994879959, 11189561113216]
+  return [result1, result2]
 }

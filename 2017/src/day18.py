@@ -10,11 +10,7 @@ def main():
         modify=lambda v: [*v, None] if len(v) == 2 else v,
     )
 
-    day.solve_day(
-        data,
-        (solve1, 9423),
-        (solve2, 7620),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def solve1(incoming):

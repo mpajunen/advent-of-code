@@ -87,6 +87,6 @@ let solve (input: string array) =
     let result1 = startChips |> findBot findTransfer
     let result2 = startChips |> distributeAll findTransfer |> outProduct
 
-    result1, result2, 157, 1085
+    result1, result2
 
 DayUtils.runDay solve

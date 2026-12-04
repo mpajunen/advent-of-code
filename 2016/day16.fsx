@@ -39,6 +39,6 @@ let solve (input: string array) =
     let result1 = input[0] |> checksumN 272
     let result2 = input[0] |> checksumN 35651584
 
-    result1, result2, "11111000111110000", "10111100110110100"
+    result1, result2
 
 DayUtils.runDay solve

@@ -71,5 +71,5 @@ export default (rows: string[]) => {
   const result1 = run(instructions, { a: 0, b: 0, ip: 0 }).b
   const result2 = run(instructions, { a: 1, b: 0, ip: 0 }).b
 
-  return [result1, result2, 255, undefined]
+  return [result1, result2]
 }

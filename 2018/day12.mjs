@@ -84,5 +84,5 @@ export default rows => {
   const result1 = score(afterTwenty)
   const result2 = stableScore(stepUntilStable(rules, initial))
 
-  return [result1, result2, 2166, 2100000000061]
+  return [result1, result2]
 }

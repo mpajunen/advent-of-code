@@ -82,5 +82,5 @@ export default (rows: string[]) => {
   const result1 = sumVersions(rootPacket)
   const result2 = calculate(rootPacket)
 
-  return [result1, result2, 879, 539051801941]
+  return [result1, result2]
 }

@@ -38,5 +38,5 @@ export default ([row]) => {
   const result1 = reactions(polarities).length
   const result2 = Math.min(...Object.values(result))
 
-  return [result1, result2, 11754, 4098]
+  return [result1, result2]
 }

@@ -42,15 +42,6 @@ let getTransform (screen: bool[,]) =
 let applyInstruction screen instruction =
     Grid.mapi (getTransform screen instruction) screen
 
-let correctCode =
-    "
-.##..####.#....####.#.....##..#...#####..##...###.
-#..#.#....#....#....#....#..#.#...##....#..#.#....
-#....###..#....###..#....#..#..#.#.###..#....#....
-#....#....#....#....#....#..#...#..#....#.....##..
-#..#.#....#....#....#....#..#...#..#....#..#....#.
-.##..#....####.####.####..##....#..#.....##..###.."
-
 let pixel on = if on then '#' else '.'
 
 let solve (input: string array) =
@@ -61,6 +52,6 @@ let solve (input: string array) =
     let result1 = screen |> Grid.countOf ((=) true)
     let result2 = screen |> Array2D.map pixel |> Grid.toString |> sprintf "\n%s"
 
-    result1, result2, 106, correctCode
+    result1, result2
 
 DayUtils.runDay solve

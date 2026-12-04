@@ -7,11 +7,7 @@ def main():
     raw_data = day.read_input(7)
     program_map = build_programs(raw_data)
 
-    day.solve_day(
-        program_map,
-        (solve1, 'qibuqqg'),
-        (solve2, 1079),
-    )
+    day.solve_day(program_map, solve1, solve2)
 
 
 def build_programs(raw):

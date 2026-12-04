@@ -74,5 +74,5 @@ export default (rows: string[]) => {
   const result1 = fillWithSand(grid).valueCounts()['O']
   const result2 = fillWithSand(addFloor(grid)).valueCounts()['O']
 
-  return [result1, result2, 795, 30214]
+  return [result1, result2]
 }

@@ -51,5 +51,5 @@ export default (rows: string[]) => {
   const result1 = passports.filter(isValid1).length
   const result2 = passports.filter(isValid2).length
 
-  return [result1, result2, 190, 121]
+  return [result1, result2]
 }

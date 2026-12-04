@@ -62,5 +62,5 @@ export default (rows: string[]) => {
   const result1 = base.messages.filter(createMatch(base.rules)).length
   const result2 = fixed.messages.filter(createMatch(fixed.rules)).length
 
-  return [result1, result2, 203, 304]
+  return [result1, result2]
 }

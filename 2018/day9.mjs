@@ -44,5 +44,5 @@ export default ([row]) => {
   const result1 = highScore(placements1.scores)
   const result2 = highScore(placements2.scores)
 
-  return [result1, result2, 408679, 3443939356]
+  return [result1, result2]
 }

@@ -5,10 +5,7 @@ from common.grid_hex import flat_move, step_distance
 def main():
     data = day.read_input(11, splitter=',')
 
-    day.solve_day(
-        data,
-        (solve, (794, 1524)),
-    )
+    day.solve_day(data, solve)
 
 
 def solve(incoming):

@@ -41,6 +41,6 @@ let solve (input: string array) =
     let result1 = patterns |> List.sumBy (findCandidates 0 >> summarize)
     let result2 = patterns |> List.sumBy (findCandidates 1 >> summarize)
 
-    result1, result2, 33047, 28806
+    result1, result2
 
 DayUtils.runDay solve

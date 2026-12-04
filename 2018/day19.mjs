@@ -21,5 +21,5 @@ export default rows => {
   const result1 = runProgram(input, 0, true)
   const result2 = runProgram(input, 1, true)
 
-  return [result1, result2, 984, 10982400]
+  return [result1, result2]
 }

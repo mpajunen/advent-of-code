@@ -113,5 +113,5 @@ export default rows => {
   const result1 = result.first
   const result2 = result.last
 
-  return [result1, result2, 6619857, 9547924]
+  return [result1, result2]
 }

@@ -95,5 +95,5 @@ export default ([row]: string[]) => {
   const result1 = getResult1(moveTimes(input, 100))
   const result2 = end2[1] * end2[end2[1]]
 
-  return [result1, result2, 49576328, 511780369955]
+  return [result1, result2]
 }

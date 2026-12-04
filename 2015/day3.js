@@ -60,5 +60,5 @@ export default ([row]) => {
 
   const result2 = countPositions(counts2)
 
-  return [result1, result2, 2592, 2360]
+  return [result1, result2]
 }

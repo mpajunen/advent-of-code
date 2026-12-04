@@ -77,6 +77,6 @@ let solve (input: string array) =
     let result1 = (withLoop |> Grid.countOf ((=) ' ')) / 4 // Expanded grid, half way around the loop
     let result2 = withLoop |> fillOutside |> compact |> Grid.countOf ((<>) ' ')
 
-    result1, result2, 6886, 371
+    result1, result2
 
 DayUtils.runDay solve

@@ -221,5 +221,5 @@ export default (rows: string[]) => {
   const result1 = findShortestPath(trees, [tiles.entrance])
   const result2 = findShortestPath(trees, tiles.subEntrances)
 
-  return [result1, result2, 6098, 1698]
+  return [result1, result2]
 }

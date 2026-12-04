@@ -84,5 +84,5 @@ export default (rows: string[]) => {
   const result1 = monkeyBusiness(runRounds(monkeys, 20))
   const result2 = monkeyBusiness(runRounds(monkeys, 10_000, denominator))
 
-  return [result1, result2, 55458, undefined]
+  return [result1, result2]
 }

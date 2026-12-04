@@ -11,11 +11,7 @@ def main():
         modify=lambda v: [int(coord) for coord in v[3:-1].split(',')],
     )
 
-    day.solve_day(
-        data,
-        (solve1, 157),
-        (solve2, 499),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def solve1(incoming):

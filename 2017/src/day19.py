@@ -8,10 +8,7 @@ from common.string import cat
 def main():
     raw_data = day.read_input(19, char_split=True)
 
-    day.solve_day(
-        raw_data,
-        (solve, ('PVBSCMEQHY', 17736)),
-    )
+    day.solve_day(raw_data, solve)
 
 
 def solve(incoming):

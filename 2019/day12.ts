@@ -116,5 +116,5 @@ export default (rows: string[]) => {
 
   const cycles = axes.map(axis => findAxisCycle(moons, axis))
 
-  return [totalEnergy, leastCommonMultiple(cycles), 14606, 543673227860472]
+  return [totalEnergy, leastCommonMultiple(cycles)]
 }

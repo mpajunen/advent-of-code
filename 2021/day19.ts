@@ -90,5 +90,5 @@ export default (rows: string[]) => {
   const result1 = uniques.length
   const result2 = largest(matches)
 
-  return [result1, result2, 332, 8507]
+  return [result1, result2]
 }

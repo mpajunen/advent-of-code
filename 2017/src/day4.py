@@ -5,11 +5,7 @@ from common.string import cat
 def main():
     data = day.read_input(4)
 
-    day.solve_day(
-        data,
-        (solve_unique, 383),
-        (solve_no_anagrams, 265),
-    )
+    day.solve_day(data, solve_unique, solve_no_anagrams)
 
 
 def has_unique_words(words):

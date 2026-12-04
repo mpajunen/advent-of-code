@@ -132,5 +132,5 @@ export default (rows: string[]) => {
   const result1 = Math.max(...soloPaths.map(p => p.release))
   const result2 = findOptimalPairRelease(pathsWithHelp)
 
-  return [result1, result2, 1641, 2261]
+  return [result1, result2]
 }

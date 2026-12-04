@@ -69,6 +69,6 @@ let solve count (input: string array) =
     let result1 = input |> parseGames |> Array.map count |> Array.reduce (*)
     let result2 = input |> parseSingleGame |> count
 
-    result1, result2, 227850, 42948149
+    result1, result2
 
 DayUtils.runDay (solve countBinarySearch)

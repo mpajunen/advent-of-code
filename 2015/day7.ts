@@ -101,5 +101,5 @@ export default (rows: string[]) => {
 
   const result2 = Object.values(fixedMap).reduce(handleConnection, {}).a
 
-  return [result1, result2, 46065, 14134]
+  return [result1, result2]
 }

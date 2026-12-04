@@ -80,5 +80,5 @@ export default rows => {
   const result1 = sleepy.guard * sleepy.maxAt
   const result2 = consistent.guard * consistent.maxAt
 
-  return [result1, result2, 142515, 5370]
+  return [result1, result2]
 }

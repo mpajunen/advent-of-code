@@ -49,15 +49,6 @@ let solve (input: string array) =
     let result1 = paint program 0 |> Map.count
     let result2 = paint program 1 |> draw
 
-    result1,
-    result2,
-    2219,
-    "
- #  #  ##  #### #  # #     ##  ###  ####   
- #  # #  # #    #  # #    #  # #  # #      
- #### #  # ###  #  # #    #  # #  # ###    
- #  # #### #    #  # #    #### ###  #      
- #  # #  # #    #  # #    #  # #    #      
- #  # #  # #     ##  #### #  # #    ####   "[1..]
+    result1, result2
 
 DayUtils.runDay solve

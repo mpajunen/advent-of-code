@@ -40,6 +40,6 @@ let solve (input: string array) =
     let result2 =
         hands |> Array.sortBy (fst >> replaceJokers >> handStrength) |> totalWinnings
 
-    result1, result2, 251058093, 249781879
+    result1, result2
 
 DayUtils.runDay solve

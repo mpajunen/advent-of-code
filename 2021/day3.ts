@@ -31,5 +31,5 @@ export default (rows: string[]) => {
   const result1 = Num.fromBits(gamma) * Num.fromBits(epsilon)
   const result2 = Num.fromBits(oxygen) * Num.fromBits(co2)
 
-  return [result1, result2, 2498354, 3277956]
+  return [result1, result2]
 }

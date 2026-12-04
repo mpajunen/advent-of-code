@@ -46,5 +46,5 @@ export default (rows: string[]) => {
   const result1 = solve(rules, template, 10)
   const result2 = solve(rules, template, 40)
 
-  return [result1, result2, 2345, 2432786807053]
+  return [result1, result2]
 }

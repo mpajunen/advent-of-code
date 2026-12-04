@@ -4,11 +4,7 @@ import common.day as day
 def main():
     data = 337
 
-    day.solve_day(
-        data,
-        (solve1, 600),
-        (solve2, 31220910),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def solve1(incoming):

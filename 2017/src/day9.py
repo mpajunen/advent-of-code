@@ -4,10 +4,7 @@ import common.day as day
 def main():
     data = day.read_input(9, True)
 
-    day.solve_day(
-        data,
-        (solve, (17390, 7825)),
-    )
+    day.solve_day(data, solve)
 
 
 def remove_ignored(incoming):

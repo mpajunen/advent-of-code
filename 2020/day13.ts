@@ -34,5 +34,5 @@ export default ([row1, row2]: string[]) => {
   const result1 = part1(id, services)
   const result2 = services.reduce(findCommon, { every: 1, after: 0 }).after
 
-  return [result1, result2, 2238, 560214575859998]
+  return [result1, result2]
 }

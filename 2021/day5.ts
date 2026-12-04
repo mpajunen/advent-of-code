@@ -24,5 +24,5 @@ export default (rows: string[]) => {
   const result1 = intersectCount(input.filter(Line.isAxial))
   const result2 = intersectCount(input)
 
-  return [result1, result2, 6666, 19081]
+  return [result1, result2]
 }

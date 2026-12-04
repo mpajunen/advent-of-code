@@ -55,5 +55,5 @@ export default (rows: string[]) => {
   const result1 = allRoutes(input, cond1).length
   const result2 = allRoutes(input, cond2).length
 
-  return [result1, result2, 4241, undefined]
+  return [result1, result2]
 }

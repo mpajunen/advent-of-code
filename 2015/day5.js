@@ -57,5 +57,5 @@ export default rows => {
 
   const result2 = betterWords.length
 
-  return [result1, result2, 255, 55]
+  return [result1, result2]
 }

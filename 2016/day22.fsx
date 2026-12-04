@@ -70,6 +70,6 @@ let solve (input: string array) =
     let result1 = nodes |> findViablePairs |> Array.length
     let result2 = nodes |> findFewestSteps // 227 too high
 
-    result1, result2, 910, 222
+    result1, result2
 
 DayUtils.runDay solve

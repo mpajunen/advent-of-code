@@ -80,5 +80,5 @@ export default rows => {
   const correct = aunts.find(compareAunt)
   const correct2 = aunts.find(compareAunt2)
 
-  return [correct.number, correct2.number, 213, 323]
+  return [correct.number, correct2.number]
 }

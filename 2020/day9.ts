@@ -33,5 +33,5 @@ export default (rows: string[]) => {
   const result1 = nums.find((n, i) => i >= PREAMBLE_SIZE && !isValid(n, i))
   const result2 = getWeakness(result1)
 
-  return [result1, result2, 29221323, 4389369]
+  return [result1, result2]
 }

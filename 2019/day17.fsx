@@ -154,6 +154,6 @@ let solve (input: string array) =
     let result1 = cameraOutput |> findIntersections |> Seq.sumBy (fun p -> p.X * p.Y)
     let result2 = cameraOutput |> getPathCommands |> IntCode.run modified |> Seq.last
 
-    result1, result2, 6000, 807320L
+    result1, result2
 
 DayUtils.runDay solve

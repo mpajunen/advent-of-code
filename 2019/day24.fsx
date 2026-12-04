@@ -96,6 +96,6 @@ let solve (input: string array) =
     let result2 =
         evolveRecursive [ initial ] MINUTES |> List.sumBy (Grid.values >> bugCount)
 
-    result1, result2, 28772955, 2023
+    result1, result2
 
 DayUtils.runDay solve

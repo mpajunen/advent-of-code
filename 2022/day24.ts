@@ -71,5 +71,5 @@ export default (rows: string[]) => {
   const result1 = leg1.time
   const result2 = leg3.time
 
-  return [result1, result2, 274, 839]
+  return [result1, result2]
 }

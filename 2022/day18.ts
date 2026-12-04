@@ -57,5 +57,5 @@ export default (rows: string[]) => {
   const result1 = 6 * cubes.length - getConnectedSideCount(cubes)
   const result2 = getSurfaceArea(cubes)
 
-  return [result1, result2, 3326, 1996]
+  return [result1, result2]
 }

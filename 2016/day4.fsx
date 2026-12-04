@@ -51,6 +51,6 @@ let solve (input: string array) =
     let result2 =
         rooms |> Array.find (decryptName >> fun s -> s.StartsWith "north") |> _.SectorId
 
-    result1, result2, 245102, 324
+    result1, result2
 
 DayUtils.runDay solve

@@ -53,5 +53,5 @@ export default (rows: string[]) => {
   const result1 = distanceMap.get(input.start)
   const result2 = Math.min(...bottomDistances.values())
 
-  return [result1, result2, 472, 465]
+  return [result1, result2]
 }

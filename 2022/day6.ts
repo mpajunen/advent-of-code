@@ -11,5 +11,5 @@ export default ([row]: string[]) => {
   const result1 = findMarker(chars, 4)
   const result2 = findMarker(chars, 14)
 
-  return [result1, result2, 1578, 2178]
+  return [result1, result2]
 }

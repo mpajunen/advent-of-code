@@ -53,5 +53,5 @@ export default (rows: string[]) => {
   const result1 = Num.sum(corrupted)
   const result2 = middle(List.sort(incomplete))
 
-  return [result1, result2, 369105, 3999363569]
+  return [result1, result2]
 }

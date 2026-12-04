@@ -46,5 +46,5 @@ export default rows => {
   const result1 = getInRadius(bots, strongest).length
   const result2 = Cube.length(findClosestMax(bots))
 
-  return [result1, result2, 442, 100985898]
+  return [result1, result2]
 }

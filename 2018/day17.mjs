@@ -136,5 +136,5 @@ export default rows => {
   const result1 = reach(situation) - input.yRange[0] + 1
   const result2 = reach(situation, [STILL])
 
-  return [result1, result2, 31641, 26321]
+  return [result1, result2]
 }

@@ -34,6 +34,6 @@ let solve (input: string array) =
     let result1 = runModified program (12, 2)
     let result2 = findInput program |> (fun (a, b) -> 100L * a + b)
 
-    result1, result2, 4138687L, 6635L
+    result1, result2
 
 DayUtils.runDay solve

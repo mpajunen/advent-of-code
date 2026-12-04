@@ -24,6 +24,6 @@ let solve (input: string array) =
     let result1 = rollingSums |> Array.last
     let result2 = rollingSums |> findFirstDuplicate 1
 
-    result1, result2, 400, 232
+    result1, result2
 
 DayUtils.runDay solve

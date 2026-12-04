@@ -14,5 +14,5 @@ export default (rows: string[]) => {
   const result1 = Math.max(...ids)
   const result2 = beforeGap + 1
 
-  return [result1, result2, 930, 515]
+  return [result1, result2]
 }

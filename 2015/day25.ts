@@ -15,5 +15,5 @@ export default (rows: string[]) => {
 
   const result1 = generateNth(getFillNumber(cell))
 
-  return [result1, undefined, 2650453, undefined]
+  return [result1]
 }

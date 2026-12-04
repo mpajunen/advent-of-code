@@ -32,5 +32,5 @@ export default (rows: string[]) => {
   const vaporized = List.sortBy(i => getLaserRotation(i.angle), closest)
   const betWinner = vaporized[200 - 1]
 
-  return [maxCount, betWinner.position.x * 100 + betWinner.position.y, 303, 408]
+  return [maxCount, betWinner.position.x * 100 + betWinner.position.y]
 }

@@ -22,6 +22,6 @@ let solve (input: string array) =
     let result1 = initialSafe |> countSafe 40
     let result2 = initialSafe |> countSafe 400_000
 
-    result1, result2, 2035, 20000577
+    result1, result2
 
 DayUtils.runDay solve

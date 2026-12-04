@@ -93,5 +93,5 @@ export default (rows: string[]) => {
     ...Object.values(dirSizes).filter(s => s >= neededSpace),
   )
 
-  return [result1, result2, 1582412, 3696336]
+  return [result1, result2]
 }

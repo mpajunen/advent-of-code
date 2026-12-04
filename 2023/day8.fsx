@@ -35,6 +35,6 @@ let solve (input: string array) =
     let result1 = travel dirs nodes "AAA" ["ZZZ"]
     let result2 = ghostTravel dirs nodes
 
-    result1, result2, 13301, 7309459565207L
+    result1, result2
 
 DayUtils.runDay solve

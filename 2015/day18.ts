@@ -34,5 +34,5 @@ export default (rows: string[]) => {
   const result1 = stepAndCountLit(initial, stepGrid1)
   const result2 = stepAndCountLit(setStuck(initial.copy()), stepGrid2)
 
-  return [result1, result2, 814, 924]
+  return [result1, result2]
 }

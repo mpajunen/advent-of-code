@@ -84,6 +84,6 @@ let solve (input: string array) =
 
     let result2 = IntCode.Computer modified |> play
 
-    result1, result2, 355, 18371
+    result1, result2
 
 DayUtils.runDay solve

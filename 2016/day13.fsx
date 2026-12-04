@@ -42,6 +42,6 @@ let solve (input: string array) =
     let result1 = costs[39, 31]
     let result2 = costs |> Grid.countOf (fun c -> c >= 0 && c <= 50)
 
-    result1, result2, 96, 141
+    result1, result2
 
 DayUtils.runDay solve

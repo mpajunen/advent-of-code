@@ -85,6 +85,6 @@ let solve (input: string array) =
     let result1 = grid |> getLongestPathLength false
     let result2 = grid |> getLongestPathLength true
 
-    result1, result2, 2246, 6622
+    result1, result2
 
 DayUtils.runDay solve

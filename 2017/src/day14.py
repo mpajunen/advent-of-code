@@ -10,11 +10,7 @@ knot_count = 128
 def main():
     data = 'wenycdww'
 
-    day.solve_day(
-        data,
-        (solve1, 8226),
-        (solve2, 1128),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def get_knots(incoming):

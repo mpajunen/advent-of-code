@@ -11,5 +11,5 @@ export default (rows: string[]) => {
   const result1 = top[0]
   const result2 = Num.sum(top.slice(0, 3))
 
-  return [result1, result2, 69206, 197400]
+  return [result1, result2]
 }

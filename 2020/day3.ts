@@ -31,5 +31,5 @@ export default (rows: string[]) => {
   const result1 = traverse(trees)({ x: 3, y: 1 })
   const result2 = Num.product(slopes.map(traverse(trees)))
 
-  return [result1, result2, 220, 2138320800]
+  return [result1, result2]
 }

@@ -12,5 +12,5 @@ export default (rows: string[]) => {
   const common = forms.map(List.intersectionOf).map(g => g.length)
   const result2 = Num.sum(common)
 
-  return [result1, result2, 6249, 3103]
+  return [result1, result2]
 }

@@ -125,5 +125,5 @@ export default (rows: string[]) => {
   const result1 = getWinningLowestMana(getInitialState('normal', boss))
   const result2 = getWinningLowestMana(getInitialState('hard', boss))
 
-  return [result1, result2, 1824, 1937]
+  return [result1, result2]
 }

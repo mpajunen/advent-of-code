@@ -107,6 +107,6 @@ let solve (input: string array) =
     let result1 = parts |> Array.filter isMatch |> Array.sumBy rating
     let result2 = allCombinations |> List.sumBy comboCount
 
-    result1, result2, 346230, 124693661917133L
+    result1, result2
 
 DayUtils.runDay solve

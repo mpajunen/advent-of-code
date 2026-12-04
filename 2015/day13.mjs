@@ -39,5 +39,5 @@ export default rows => {
   const perms2 = utils.getCircularPermutations(getKeys(people2))
   const limits2 = utils.getPermutationMinMax(perms2, amounts2)
 
-  return [limits.max, limits2.max, 618, 601]
+  return [limits.max, limits2.max]
 }

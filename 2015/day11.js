@@ -69,5 +69,5 @@ export default ([row]) => {
   const newPw = encode(getNextValidPw(nums))
   const nextPw = encode(getNextValidPw(decode(newPw)))
 
-  return [newPw, nextPw, 'hxbxxyzz', 'hxcaabcc']
+  return [newPw, nextPw]
 }

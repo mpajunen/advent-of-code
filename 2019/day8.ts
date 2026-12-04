@@ -22,13 +22,5 @@ export default ([row]: string[]) => {
     .join('')
   const text = Str.chunk(WIDTH, pixels).join('\n')
 
-  return [checkCounts[1] * checkCounts[2], text, 1806, expectedText]
+  return [checkCounts[1] * checkCounts[2], text]
 }
-
-const expectedText = `
-  ##  ##  #### ###   ##  
-   # #  # #    #  # #  # 
-   # #  # ###  #  # #  # 
-   # #### #    ###  #### 
-#  # #  # #    # #  #  # 
- ##  #  # #    #  # #  # `.slice(1) // Remove leading newline

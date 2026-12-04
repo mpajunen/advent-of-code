@@ -115,5 +115,5 @@ export default rows => {
   const result1 = Num.sum(types.values())
   const result2 = createCosts(overTypes).get(input.target).torch
 
-  return [result1, result2, 11810, 1015]
+  return [result1, result2]
 }

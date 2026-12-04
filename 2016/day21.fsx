@@ -63,6 +63,6 @@ let solve (input: string array) =
     let result1 = operations |> Array.fold operate "abcdefgh"
     let result2 = operations |> Array.rev |> Array.fold reverseOperate "fbgdceah"
 
-    result1, result2, "bgfacdeh", "bdgheacf"
+    result1, result2
 
 DayUtils.runDay solve

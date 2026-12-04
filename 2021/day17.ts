@@ -50,5 +50,5 @@ export default (rows: string[]) => {
   const result1 = Math.max(...solutions)
   const result2 = solutions.length
 
-  return [result1, result2, 6903, 2351]
+  return [result1, result2]
 }

@@ -120,5 +120,5 @@ export default (rows: string[]) => {
   const result1 = getRegionSize(processRounds(grid.copy(), 10))
   const result2 = processRoundsUntilStop(grid.copy())
 
-  return [result1, result2, 3800, 916]
+  return [result1, result2]
 }

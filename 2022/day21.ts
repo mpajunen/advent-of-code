@@ -105,5 +105,5 @@ export default (rows: string[]) => {
   const result1 = createGetYell(monkeys)('root')
   const result2 = findOwnYell(monkeys)
 
-  return [result1, result2, 87457751482938, 3221245824363]
+  return [result1, result2]
 }

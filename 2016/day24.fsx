@@ -71,6 +71,6 @@ let solve (input: string array) =
     let result1 = distances |> findShortestToMarked false
     let result2 = distances |> findShortestToMarked true
 
-    result1, result2, 470, 720
+    result1, result2
 
 DayUtils.runDay solve

@@ -41,6 +41,6 @@ let solve (input: string array) =
     let result1 = pairs |> List.sumBy (pairDistance 2)
     let result2 = pairs |> List.sumBy (pairDistance 1_000_000)
 
-    result1, result2, 9639160L, 752936133304L
+    result1, result2
 
 DayUtils.runDay solve

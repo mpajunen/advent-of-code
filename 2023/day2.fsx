@@ -38,6 +38,6 @@ let solve (input: string array) =
     let result1 = games |> Array.filter isPossibleGame |> Array.sumBy (fun g -> g.Id)
     let result2 = games |> Array.sumBy getGamePower
 
-    result1, result2, 2105, 72422
+    result1, result2
 
 DayUtils.runDay solve

@@ -14,5 +14,5 @@ export default (rows: string[]) => {
   const result1 = passwords.filter(isValid1).length
   const result2 = passwords.filter(isValid2).length
 
-  return [result1, result2, 600, 245]
+  return [result1, result2]
 }

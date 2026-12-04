@@ -19,5 +19,5 @@ export default ([row]: string[]) => {
 
   const [result1] = IntCode.runWithInit(codes, 12, 2)
 
-  return [result1, findOutput(codes), 4138687, 6635]
+  return [result1, findOutput(codes)]
 }

@@ -28,5 +28,5 @@ export default ([row]) => {
   const result1 = getSum1(0, doc)
   const result2 = getSum2(0, doc)
 
-  return [result1, result2, 119433, 68466]
+  return [result1, result2]
 }

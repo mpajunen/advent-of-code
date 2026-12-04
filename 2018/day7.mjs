@@ -72,5 +72,5 @@ export default rows => {
   const result1 = getWorkingOrder(input).join('')
   const result2 = getTotalTime(input, costs, [], [])
 
-  return [result1, result2, 'OVXCKZBDEHINPFSTJLUYRWGAMQ', 955]
+  return [result1, result2]
 }

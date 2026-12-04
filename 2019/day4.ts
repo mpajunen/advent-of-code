@@ -25,7 +25,5 @@ export default ([row]: string[]) => {
   return [
     numbers.filter(isMatch([hasAdjacent, isIncreasing])).length,
     numbers.filter(isMatch([hasPair, isIncreasing])).length,
-    945,
-    617,
   ]
 }

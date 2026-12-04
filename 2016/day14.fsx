@@ -51,6 +51,6 @@ let solve (input: string array) =
     let result1 = input[0] |> hashMd5 |> findKey
     let result2 = input[0] |> hashStretch |> findKey
 
-    result1, result2, 16106, 22423
+    result1, result2
 
 DayUtils.runDay solve

@@ -135,5 +135,5 @@ export default (rows: string[]) => {
   const result1 = Num.product(corners.map(c => c.id))
   const result2 = image.valueCounts()['#'] - count * SEA_MONSTER.length
 
-  return [result1, result2, 27803643063307, 1644]
+  return [result1, result2]
 }

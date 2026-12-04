@@ -4,11 +4,7 @@ import common.day as day
 def main():
     data = day.read_input(13, splitter=': ')
 
-    day.solve_day(
-        data,
-        (get_score, 1904),
-        (solve2, 3833504),
-    )
+    day.solve_day(data, get_score, solve2)
 
 
 def is_at_zero(size, now):

@@ -40,6 +40,6 @@ let solve (input: string array) =
         |> Seq.filter (fun n -> Seq.length n = 2)
         |> Seq.sumBy (Seq.map _.Number >> product)
 
-    result1, result2, 550934, 81997870
+    result1, result2
 
 DayUtils.runDay solve

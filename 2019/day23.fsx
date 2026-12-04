@@ -48,6 +48,6 @@ let solve (input: string array) =
     let result1 = program |> createComputers |> runUntilFirst
     let result2 = program |> createComputers |> runUntilRepeat
 
-    result1, result2, 17714L, 10982L
+    result1, result2
 
 DayUtils.runDay solve

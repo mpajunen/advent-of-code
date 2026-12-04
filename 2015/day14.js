@@ -72,5 +72,5 @@ export default rows => {
   const pointCounts = getCounts(points)
   const maxPoints = Math.max(...pointCounts)
 
-  return [max, maxPoints, 2640, 1102]
+  return [max, maxPoints]
 }

@@ -32,5 +32,5 @@ export default (rows: string[]) => {
   const totalOrbits = orbits.getNodes().map(orbits.getAncestors).flat().length
   const santaDistance = orbits.getHopDistance('YOU', 'SAN')
 
-  return [totalOrbits, santaDistance, 314247, 514]
+  return [totalOrbits, santaDistance]
 }

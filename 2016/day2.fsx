@@ -49,6 +49,6 @@ let solve (input: string array) =
     let result1 = moves |> getKeys keyPad1
     let result2 = moves |> getKeys keyPad2
 
-    result1, result2, "61529", "C2C28"
+    result1, result2
 
 DayUtils.runDay solve

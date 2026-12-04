@@ -44,5 +44,5 @@ export default (rows: string[]) => {
   const result1 = totalOn(withinLimits(solved))
   const result2 = totalOn(solved)
 
-  return [result1, result2, 547648, 1206644425246111]
+  return [result1, result2]
 }

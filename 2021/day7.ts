@@ -26,5 +26,5 @@ export default (rows: string[]) => {
   const result1 = minimumFuel(input, cost1)
   const result2 = minimumFuel(input, cost2)
 
-  return [result1, result2, 356179, 99788435]
+  return [result1, result2]
 }

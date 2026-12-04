@@ -26,5 +26,5 @@ export default (rows: string[]) => {
   const result1 = counts[1] * counts[3]
   const result2 = Num.product(seqCombinations)
 
-  return [result1, result2, 1848, 8099130339328]
+  return [result1, result2]
 }

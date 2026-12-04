@@ -72,5 +72,5 @@ export default (rows: string[]) => {
   const result1 = grid.valueCounts()[1]
   const result2 = flipped.valueCounts()[1]
 
-  return [result1, result2, 473, undefined]
+  return [result1, result2]
 }

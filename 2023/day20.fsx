@@ -95,6 +95,6 @@ let solve (input: string array) =
     // In theory, you'd need to calculate the least common multiple. In practice, not.
     let result2 = firstLows |> Map.values |> Seq.map int64 |> Seq.reduce (*)
 
-    result1, result2, 841763884, 246006621493687L
+    result1, result2
 
 DayUtils.runDay solve

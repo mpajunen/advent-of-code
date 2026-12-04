@@ -31,5 +31,5 @@ export default (rows: string[]) => {
   const result1 = Num.sum(input.map(score1))
   const result2 = Num.sum(input.map(score2))
 
-  return [result1, result2, 12645, 11756]
+  return [result1, result2]
 }

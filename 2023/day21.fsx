@@ -141,6 +141,6 @@ let solve (input: string array) =
     let result1 = getSlotCount costs 64
     let result2 = findReachable grid costs 26501365
 
-    result1, result2, 3572, 594606492802848L
+    result1, result2
 
 DayUtils.runDay solve

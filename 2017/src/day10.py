@@ -6,11 +6,7 @@ from common.string import cat, hex_byte
 def main():
     data = day.read_input(10)
 
-    day.solve_day(
-        data,
-        (solve1, 1935),
-        (solve2, 'dc7e7dee710d4c7201ce42713e6b8359'),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def solve1(incoming):

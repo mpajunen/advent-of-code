@@ -87,6 +87,6 @@ let solve (input: string array) =
 
     let result2 = Operation.apply cards 2020L reverseOp
 
-    result1, result2, 6978L, 24_460_989_449_140L
+    result1, result2
 
 DayUtils.runDay solve

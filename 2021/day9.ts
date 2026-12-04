@@ -41,5 +41,5 @@ export default (rows: string[]) => {
   const result1 = Num.sum(low.map(([, value]) => value + 1))
   const result2 = Num.product(List.sort(basins.map(b => b.length)).slice(-3))
 
-  return [result1, result2, 588, 964712]
+  return [result1, result2]
 }

@@ -34,6 +34,6 @@ let solve (input: string array) =
     let result1 = input |> Array.sumBy (findDigits directDigits >> calibration)
     let result2 = input |> Array.sumBy (findDigits allDigits >> calibration)
 
-    result1, result2, 55208, 54578
+    result1, result2
 
 DayUtils.runDay solve

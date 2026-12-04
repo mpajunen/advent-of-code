@@ -40,6 +40,6 @@ let solve (input: string array) =
     let result1 = intersections |> Array.map (Vec.manhattan origin) |> Array.min
     let result2 = intersections |> Array.map (stepsTo wires) |> Array.min
 
-    result1, result2, 266, 19242
+    result1, result2
 
 DayUtils.runDay solve

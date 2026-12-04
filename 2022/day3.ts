@@ -11,5 +11,5 @@ export default (rows: string[]) => {
   const result1 = Num.sum(misplaced.map(priority))
   const result2 = Num.sum(badges.map(priority))
 
-  return [result1, result2, 7878, 2760]
+  return [result1, result2]
 }

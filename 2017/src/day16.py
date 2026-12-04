@@ -14,11 +14,7 @@ def main():
         modify=build_move,
     )
 
-    day.solve_day(
-        data,
-        (solve1, 'cgpfhdnambekjiol'),
-        (solve2, 'gjmiofcnaehpdlbk'),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def build_move(raw):

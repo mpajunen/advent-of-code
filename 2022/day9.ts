@@ -32,5 +32,5 @@ export default (rows: string[]) => {
     List.range(1, 10).reduce(getNextPositions, headPositions),
   )
 
-  return [result1, result2, 6470, 2658]
+  return [result1, result2]
 }

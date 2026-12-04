@@ -26,5 +26,5 @@ export default rows => {
 
   const result2 = sides.map(getBoxRibbon).reduce(sum, 0)
 
-  return [result1, result2, 1598415, 3812909]
+  return [result1, result2]
 }

@@ -167,5 +167,5 @@ export default (rows: string[]) => {
   const result1 = findSolutions(getInput(rows))
   const result2 = findSolutions(getInput(withExtraRows))
 
-  return [result1, result2, 10607, 59071]
+  return [result1, result2]
 }

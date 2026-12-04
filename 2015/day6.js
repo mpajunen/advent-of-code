@@ -69,5 +69,5 @@ export default rows => {
     result2 += getLocationBrightness(i, j)
   })
 
-  return [result1, result2, 377891, 14110788]
+  return [result1, result2]
 }

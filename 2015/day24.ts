@@ -40,5 +40,5 @@ export default (rows: string[]) => {
   const result1 = findSmallestGroupEntanglement(packages, 3)
   const result2 = findSmallestGroupEntanglement(packages, 4)
 
-  return [result1, result2, 11846773891, 80393059]
+  return [result1, result2]
 }

@@ -73,6 +73,6 @@ let solve (input: string array) =
     let result1 = bricks.Length - singleSupports.Count
     let result2 = singleSupports |> Set.toList |> List.sumBy getSupportingCount
 
-    result1, result2, 434, 61209
+    result1, result2
 
 DayUtils.runDay solve

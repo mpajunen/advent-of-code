@@ -20,6 +20,6 @@ let solve (input: string array) =
     let result1 = triangles |> Seq.filter isPossible |> Seq.length
     let result2 = triangles |> getVertical |> Seq.filter isPossible |> Seq.length
 
-    result1, result2, 869, 1544
+    result1, result2
 
 DayUtils.runDay solve

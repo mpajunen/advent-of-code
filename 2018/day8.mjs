@@ -40,5 +40,5 @@ export default ([row]) => {
   const result1 = metaSum(root)
   const result2 = nodeValue(root)
 
-  return [result1, result2, 0, 27490]
+  return [result1, result2]
 }

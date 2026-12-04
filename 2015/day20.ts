@@ -30,5 +30,5 @@ export default (rows: string[]) => {
   const result1 = deliver(target, 10)
   const result2 = deliver(target, 11, 50)
 
-  return [result1, result2, 776160, 786240]
+  return [result1, result2]
 }

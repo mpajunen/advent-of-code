@@ -129,6 +129,6 @@ let solve (input: string array) =
     let result1 = distances |> Map.find origin
     let result2 = distances |> Map.values |> Seq.max
 
-    result1, result2, 272, 398
+    result1, result2
 
 DayUtils.runDay solve

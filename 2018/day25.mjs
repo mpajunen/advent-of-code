@@ -17,5 +17,5 @@ export default rows => {
 
   const result1 = getConstellationCount(points)
 
-  return [result1, undefined, 377, undefined]
+  return [result1]
 }

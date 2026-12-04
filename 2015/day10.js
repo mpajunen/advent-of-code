@@ -30,5 +30,5 @@ export default ([row]) => {
   const result1 = iterate(row, 40).length
   const result2 = iterate(row, 50).length
 
-  return [result1, result2, 252594, 3579328]
+  return [result1, result2]
 }

@@ -14,5 +14,5 @@ export default (rows: string[]) => {
   const result1 = Num.sum(masses.map(getBaseFuel))
   const result2 = Num.sum(masses.map(getFuel))
 
-  return [result1, result2, 3337766, 5003788]
+  return [result1, result2]
 }

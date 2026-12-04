@@ -37,5 +37,5 @@ export default (rows: string[]) => {
   const result1 = grid.countBy(isVisibleFromEdge)
   const result2 = grid.map(getScenicScore).findMax().max
 
-  return [result1, result2, 1662, 537600]
+  return [result1, result2]
 }

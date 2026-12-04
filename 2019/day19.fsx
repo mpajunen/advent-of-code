@@ -78,6 +78,6 @@ let solve (input: string array) =
     let result1 = scanResult |> Seq.collect id |> Seq.sum
     let result2 = scanResult |> findLandingPosition scan |> (fun l -> l.X * 10000 + l.Y)
 
-    result1, result2, 203, 8771057
+    result1, result2
 
 DayUtils.runDay solve

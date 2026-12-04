@@ -28,6 +28,6 @@ let solve (input: string array) =
     let result1 = cards |> Array.sumBy points
     let result2 = cards |> cardCounts |> Array.sum
 
-    result1, result2, 25010, 9924412
+    result1, result2
 
 DayUtils.runDay solve

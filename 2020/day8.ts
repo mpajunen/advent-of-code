@@ -58,5 +58,5 @@ export default (rows: string[]) => {
   const [, result1] = run(instructions)
   const [result2] = tryFixes(instructions)
 
-  return [result1, result2, 1420, 1245]
+  return [result1, result2]
 }

@@ -148,5 +148,5 @@ export default (rows: string[]) => {
   const result1 = findLimitCost(items, boss, true)
   const result2 = findLimitCost(items, boss, false)
 
-  return [result1, result2, 78, 148]
+  return [result1, result2]
 }

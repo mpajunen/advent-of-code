@@ -39,6 +39,6 @@ let solve (input: string array) =
     let result1 = int input[0] |> takePresents fromNext
     let result2 = int input[0] |> takePresents fromAcross
 
-    result1, result2, 1842613, 1424135
+    result1, result2
 
 DayUtils.runDay solve

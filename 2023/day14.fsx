@@ -45,6 +45,6 @@ let solve (input: string array) =
     let result1 = grid |> Grid.cols |> Array.sumBy (slideLine [] >> getColumnLoad)
     let result2 = grid |> findCycled |> Grid.cols |> Array.sumBy getColumnLoad
 
-    result1, result2, 108826, 99291
+    result1, result2
 
 DayUtils.runDay solve

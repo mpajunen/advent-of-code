@@ -51,6 +51,6 @@ let rec findLowestClock n instructions =
 let solve (input: string array) =
     let result1 = input |> Array.map parseInstruction |> findLowestClock 0
 
-    result1, (), 196, ()
+    result1, ()
 
 DayUtils.runDay solve

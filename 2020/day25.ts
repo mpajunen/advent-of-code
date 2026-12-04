@@ -25,5 +25,5 @@ export default (rows: string[]) => {
 
   const result1 = transformTimes(pub[1], sizes[0])
 
-  return [result1, undefined, 354320, undefined]
+  return [result1]
 }

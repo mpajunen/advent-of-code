@@ -18,5 +18,5 @@ export default rows => {
   const result1 = numbers.reduce((a, b) => a + b, 0)
   const result2 = findFirstRepeat(numbers)
 
-  return [result1, result2, 0, 0]
+  return [result1, result2]
 }

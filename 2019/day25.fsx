@@ -83,6 +83,6 @@ let solve (input: string array) =
 
     let result1 = program |> createGame |> play
 
-    result1, (), 2098048, ()
+    result1, ()
 
 DayUtils.runDay solve

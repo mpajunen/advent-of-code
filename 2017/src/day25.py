@@ -4,10 +4,7 @@ import common.day as day
 def main():
     data = day.read_input('25-simple')
 
-    day.solve_day(
-        data,
-        (solve, 3099),
-    )
+    day.solve_day(data, solve)
 
 
 def solve(incoming):

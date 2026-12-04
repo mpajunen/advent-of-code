@@ -38,6 +38,6 @@ let solve (input: string array) =
     let result1 = instructions1 |> solvePart program
     let result2 = instructions2 |> solvePart program
 
-    result1, result2, 19360724L, 1140450681L
+    result1, result2
 
 DayUtils.runDay solve

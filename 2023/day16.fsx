@@ -69,6 +69,6 @@ let solve (input: string array) =
     let result1 = initial |> energize layout
     let result2 = startOptions layout |> List.map (energize layout) |> List.max
 
-    result1, result2, 6514, 8089
+    result1, result2
 
 DayUtils.runDay solve

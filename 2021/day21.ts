@@ -101,5 +101,5 @@ export default (rows: string[]) => {
   const result1 = Math.min(...game1.players.map(p => p.score)) * game1.dieRolls
   const result2 = diracWinCounts.max()
 
-  return [result1, result2, 1004670, 492043106122795]
+  return [result1, result2]
 }

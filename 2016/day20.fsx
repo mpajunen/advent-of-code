@@ -22,6 +22,6 @@ let solve (input: string array) =
     let result1 = allowed |> List.head |> fst
     let result2 = allowed |> List.sumBy (fun (a, b) -> b - a + 1L)
 
-    result1, result2, 22887907L, 109L
+    result1, result2
 
 DayUtils.runDay solve

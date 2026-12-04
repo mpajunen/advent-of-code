@@ -28,5 +28,5 @@ export default (rows: string[]) => {
   const result1 = Num.sum(steps(buildCounts(input), 80))
   const result2 = Num.sum(steps(buildCounts(input), 256))
 
-  return [result1, result2, 385391, 1728611055389]
+  return [result1, result2]
 }

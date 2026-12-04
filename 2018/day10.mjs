@@ -63,5 +63,5 @@ export default rows => {
   createPositionGrid(points, result2).stringGrid()
   const result1 = 'FBHKLEAG'
 
-  return [result1, result2, 'FBHKLEAG', 10009]
+  return [result1, result2]
 }

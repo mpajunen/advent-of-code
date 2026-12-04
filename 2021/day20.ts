@@ -57,5 +57,5 @@ export default (rows: string[]) => {
   const result1 = enhanceTimes(algorithm, image, 2).valueCounts()['#']
   const result2 = enhanceTimes(algorithm, image, 50).valueCounts()['#']
 
-  return [result1, result2, 5680, 19766]
+  return [result1, result2]
 }

@@ -8,10 +8,7 @@ def main():
         modify=tuple,
     )
 
-    day.solve_day(
-        data,
-        (solve, (1511, 1471)),
-    )
+    day.solve_day(data, solve)
 
 
 def solve(incoming):

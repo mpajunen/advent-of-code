@@ -139,5 +139,5 @@ export default rows => {
   const result1 = Vec2.toString(firstCrash.position)
   const result2 = Vec2.toString(finalCart.position)
 
-  return [result1, result2, '91,69', '44,87']
+  return [result1, result2]
 }

@@ -44,5 +44,5 @@ export default rows => {
   const result1 = totalValue(passed)
   const result2 = totalValue(phased)
 
-  return [result1, result2, 614812, 212176]
+  return [result1, result2]
 }

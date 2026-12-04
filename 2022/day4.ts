@@ -11,5 +11,5 @@ export default (rows: string[]) => {
   const result1 = input.filter(([a, b]) => Range.eitherContains(a, b)).length
   const result2 = input.filter(([a, b]) => Range.overlaps(a, b)).length
 
-  return [result1, result2, 538, 792]
+  return [result1, result2]
 }

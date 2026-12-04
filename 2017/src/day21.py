@@ -9,11 +9,7 @@ def main():
         modify=lambda v: create_pattern(v.split('/')),
     )
 
-    day.solve_day(
-        data,
-        (solve1, 194),
-        (solve2, 2536879),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def create_pattern(rows):

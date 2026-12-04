@@ -38,5 +38,5 @@ export default (rows: string[]) => {
   const result1 = getComboCount(input)
   const result2 = getLeastContainersCount(input)
 
-  return [result1, result2, 4372, 4]
+  return [result1, result2]
 }

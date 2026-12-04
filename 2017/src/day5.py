@@ -4,11 +4,7 @@ import common.day as day
 def main():
     data = day.read_input(5)
 
-    day.solve_day(
-        data,
-        (solve1, 396086),
-        (solve2, 28675390),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def move(values, change):

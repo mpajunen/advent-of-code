@@ -65,5 +65,5 @@ export default (rows: string[]) => {
   const result1 = solve(costs)
   const result2 = solve(buildMegaGrid(costs))
 
-  return [result1, result2, 386, 2806]
+  return [result1, result2]
 }

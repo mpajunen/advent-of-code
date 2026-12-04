@@ -64,8 +64,7 @@ let solve (input: string array) =
     let (minEdges, minCounts) = edges |> repeatKarger
 
     let result1 = minCounts[fst minEdges[0]] * minCounts[snd minEdges[0]]
-    let result2 = 0
 
-    result1, result2, 568214, 0
+    result1, ()
 
 DayUtils.runDay solve

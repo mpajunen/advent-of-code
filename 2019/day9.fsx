@@ -9,6 +9,6 @@ let solve (input: string array) =
     let result1 = IntCode.run program [|1|] |> Array.last
     let result2 = IntCode.run program [|2|] |> Array.last
 
-    result1, result2, 3989758265L, 76791L
+    result1, result2
 
 DayUtils.runDay solve

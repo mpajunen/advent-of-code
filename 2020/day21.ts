@@ -56,5 +56,5 @@ export default (rows: string[]) => {
   const result1 = nonCauses.length
   const result2 = canonical.join(',')
 
-  return [result1, result2, 2230, 'qqskn,ccvnlbp,tcm,jnqcd,qjqb,xjqd,xhzr,cjxv']
+  return [result1, result2]
 }

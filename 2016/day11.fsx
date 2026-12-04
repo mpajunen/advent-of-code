@@ -117,6 +117,6 @@ let solve (input: string array) =
     let result1 = items |> findMinimumSteps
     let result2 = items |> Array.append extraParts |> findMinimumSteps
 
-    result1, result2, 47, 71
+    result1, result2
 
 DayUtils.runDay solve

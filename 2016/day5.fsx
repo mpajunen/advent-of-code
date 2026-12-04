@@ -28,6 +28,6 @@ let getPasswords doorId =
 let solve (input: string array) =
     let result1, result2 = input[0] |> getPasswords
 
-    result1, result2, "c6697b55", "8c35d1ab"
+    result1, result2
 
 DayUtils.runDay solve

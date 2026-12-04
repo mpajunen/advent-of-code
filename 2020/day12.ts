@@ -84,5 +84,5 @@ export default (rows: string[]) => {
   const result1 = Vec2.manhattan(Vec2.origin, end1.position)
   const result2 = Vec2.manhattan(Vec2.origin, end2.position)
 
-  return [result1, result2, 882, 28885]
+  return [result1, result2]
 }

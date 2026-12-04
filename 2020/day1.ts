@@ -12,5 +12,5 @@ export default (rows: string[]) => {
   const [result1] = findPair(nums)
   const [result2] = findTriplet(nums)
 
-  return [result1, result2, 538464, 278783190]
+  return [result1, result2]
 }

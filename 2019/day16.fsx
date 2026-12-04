@@ -32,6 +32,6 @@ let solve (input: string array) =
     let result1 = digits |> repeatTransform fft |> getMessage
     let result2 = repeated[offset..] |> repeatTransform simplifiedFft |> getMessage
 
-    result1, result2, "69549155", "83253465"
+    result1, result2
 
 DayUtils.runDay solve

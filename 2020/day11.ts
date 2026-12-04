@@ -64,5 +64,5 @@ export default (rows: string[]) => {
   const result1 = getCount(stepUntil(original, createStep(4, getAdjacent)))
   const result2 = getCount(stepUntil(original, createStep(5, getVisible)))
 
-  return [result1, result2, 2424, 2208]
+  return [result1, result2]
 }

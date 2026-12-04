@@ -76,5 +76,5 @@ export default (rows: string[]) => {
   )
   const result2 = Num.sum(input.map(solve))
 
-  return [result1, result2, 521, 1016804]
+  return [result1, result2]
 }

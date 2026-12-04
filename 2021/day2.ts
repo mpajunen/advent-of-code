@@ -47,5 +47,5 @@ export default (rows: string[]) => {
   const result1 = sub1.depth * sub1.horizontal
   const result2 = sub2.depth * sub2.horizontal
 
-  return [result1, result2, 2091984, 2086261056]
+  return [result1, result2]
 }

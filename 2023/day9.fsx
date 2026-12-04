@@ -20,6 +20,6 @@ let solve (input: string array) =
     let result1 = rows |> Array.sumBy (fillDiffs >> extrapolate)
     let result2 = rows |> Array.sumBy (List.rev >> fillDiffs >> extrapolate)
 
-    result1, result2, 1887980197, 990
+    result1, result2
 
 DayUtils.runDay solve

@@ -39,5 +39,5 @@ export default (rows: string[]) => {
   const result1 = Num.sum(correctIndices)
   const result2 = Num.product(dividerIndices)
 
-  return [result1, result2, 5208, 25792]
+  return [result1, result2]
 }

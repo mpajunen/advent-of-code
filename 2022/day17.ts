@@ -131,5 +131,5 @@ export default ([jets]: string[]) => {
   const result1 = buildTower(jets, 2022).top
   const result2 = getCycleRocks(buildTower(jets, CYCLE_SEARCH_ROCK_COUNT).tops)
 
-  return [result1, result2, 3173, 1570930232582]
+  return [result1, result2]
 }

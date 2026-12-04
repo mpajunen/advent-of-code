@@ -30,6 +30,6 @@ let solve (input: string array) =
     let result1 = instructions |> init 7 |> exec |> (fun registers -> registers["a"])
     let result2 = instructions |> init 12 |> exec |> (fun registers -> registers["a"])
 
-    result1, result2, 10223, 479006783
+    result1, result2
 
 DayUtils.runDay solve

@@ -172,6 +172,6 @@ let solve (input: string array) =
     let result2 =
         stones |> getRockVelocity |> getRockStart stones |> (fun s -> s.X + s.Y + s.Z)
 
-    result1, result2, 19523, 566373506408017L
+    result1, result2
 
 DayUtils.runDay solve

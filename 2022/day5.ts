@@ -51,5 +51,5 @@ export default (rows: string[]) => {
     .map(s => s[0])
     .join('')
 
-  return [result1, result2, 'CNSZFDVLJ', 'QNDWLMGNS']
+  return [result1, result2]
 }

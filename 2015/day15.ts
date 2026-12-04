@@ -82,5 +82,5 @@ export default (rows: string[]) => {
   const result1 = findHighestScore(ingredients)
   const result2 = findHighestScore(ingredients, 500)
 
-  return [result1, result2, 18965440, 15862900]
+  return [result1, result2]
 }

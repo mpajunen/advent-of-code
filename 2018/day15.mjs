@@ -220,5 +220,5 @@ export default input => {
   const result1 = game(createStart(input)).play()
   const result2 = game(createStart(input), BOOSTED_DAMAGE).play()
 
-  return [result1, result2, 188576, 57112]
+  return [result1, result2]
 }

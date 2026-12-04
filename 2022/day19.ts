@@ -118,5 +118,5 @@ export default (rows: string[]) => {
   const result1 = Num.sum(qualityLevels)
   const result2 = Num.product(geodeCounts)
 
-  return [result1, result2, 1413, 21080]
+  return [result1, result2]
 }

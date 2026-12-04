@@ -95,5 +95,5 @@ export default (rows: string[]) => {
   const result1 = Num.sum(Object.values(end1.registers))
   const result2 = Num.sum(Object.values(end2.registers))
 
-  return [result1, result2, 6559449933360, 3369767240513]
+  return [result1, result2]
 }

@@ -37,6 +37,6 @@ let solve (input: string array) =
     let result1 = findMax { 0..4 }
     let result2 = findMax { 5..9 }
 
-    result1, result2, 30940L, 76211147L
+    result1, result2
 
 DayUtils.runDay solve

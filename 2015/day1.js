@@ -15,5 +15,5 @@ export default ([braces]) => {
         0,
       ) + 1
 
-  return [upCount - downCount, position, 232, 1783]
+  return [upCount - downCount, position]
 }

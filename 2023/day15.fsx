@@ -48,6 +48,6 @@ let solve (input: string array) =
     let result1 = steps |> Array.sumBy hash
     let result2 = steps |> buildBoxes |> Array.mapi boxScore |> Array.sum
 
-    result1, result2, 519603, 244342
+    result1, result2
 
 DayUtils.runDay solve

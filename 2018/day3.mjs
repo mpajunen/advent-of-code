@@ -41,5 +41,5 @@ export default rows => {
   const result1 = counts[OVERLAP]
   const result2 = untouched.number
 
-  return [result1, result2, 120419, 445]
+  return [result1, result2]
 }

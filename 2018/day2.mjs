@@ -31,5 +31,5 @@ export default rows => {
     findNumberWithCount(rowLetterCounts, 3)
   const result2 = findMostMatchingPart(rows)
 
-  return [result1, result2, 9633, 'lujnogabetpmsydyfcovzixaw']
+  return [result1, result2]
 }

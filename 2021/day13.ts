@@ -39,5 +39,5 @@ export default (rows: string[]) => {
   ).length
   const result2 = solve(dots, folds).stringGrid() // PERCGJPB
 
-  return [result1, result2, 781, undefined]
+  return [result1, result2]
 }

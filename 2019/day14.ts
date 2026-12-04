@@ -93,5 +93,5 @@ export default (rows: string[]) => {
 
   const oreCount = findOreCount(reactions, [{ resource: 'FUEL', count: 1 }])
 
-  return [oreCount, findMaxFuel(reactions, 1_000_000_000_000), 301997, 6216589]
+  return [oreCount, findMaxFuel(reactions, 1_000_000_000_000)]
 }

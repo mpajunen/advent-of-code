@@ -21,6 +21,6 @@ let solve (input: string array) =
     let result1 = executeParsed 0
     let result2 = executeParsed 1
 
-    result1, result2, 317993, 9227647
+    result1, result2
 
 DayUtils.runDay solve

@@ -39,6 +39,6 @@ let solve (input: string array) =
     let result1 = discs |> findSlot 0
     let result2 = discs @ [ extraDisc ] |> findSlot 0
 
-    result1, result2, 317371, 2080951
+    result1, result2
 
 DayUtils.runDay solve

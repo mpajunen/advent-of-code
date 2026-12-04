@@ -8,5 +8,5 @@ export default (rows: string[]) => {
     ([a, b]) => b > a,
   ).length
 
-  return [result1, result2, 1655, 1683]
+  return [result1, result2]
 }

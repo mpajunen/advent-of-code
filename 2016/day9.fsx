@@ -17,6 +17,6 @@ let solve (input: string array) =
     let result1 = input[0] |> getSize false
     let result2 = input[0] |> getSize true
 
-    result1, result2, 107035L, 11451628995L
+    result1, result2
 
 DayUtils.runDay solve

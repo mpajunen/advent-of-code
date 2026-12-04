@@ -37,5 +37,5 @@ export default rows => {
 
   const result2 = getTotalLength(encoded) - getTotalLength(rows)
 
-  return [result1, result2, 1371, 2117]
+  return [result1, result2]
 }

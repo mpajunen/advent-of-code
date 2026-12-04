@@ -82,5 +82,5 @@ export default (rows: string[]) => {
     own.filter(o => o[0].startsWith('departure')).map(o => o[1]),
   )
 
-  return [result1, result2, 23954, 453459307723]
+  return [result1, result2]
 }

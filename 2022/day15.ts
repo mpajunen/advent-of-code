@@ -86,5 +86,5 @@ export default (rows: string[]) => {
     Num.sum(getTestCoverage(sensors)) - getTestBeaconCount(beacons)
   const result2 = distress.x * 4_000_000 + distress.y
 
-  return [result1, result2, 5511201, 11318723411840]
+  return [result1, result2]
 }

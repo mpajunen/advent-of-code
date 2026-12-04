@@ -7,11 +7,7 @@ from common.prime import is_prime
 def main():
     data = day.read_input(23, splitter=' ')
 
-    day.solve_day(
-        data,
-        (solve1, 3969),
-        (solve2, 917),
-    )
+    day.solve_day(data, solve1, solve2)
 
 
 def solve1(incoming):

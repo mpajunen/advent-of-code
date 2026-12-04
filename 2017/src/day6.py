@@ -5,10 +5,7 @@ import common.day as day
 def main():
     data = day.read_input(6)
 
-    day.solve_day(
-        data,
-        (solve, (3156, 1610)),
-    )
+    day.solve_day(data, solve)
 
 
 def distribute(position):

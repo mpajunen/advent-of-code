@@ -26,5 +26,5 @@ export default ([input]) => {
   const result1 = findMd5WithPrefix(input, '00000')
   const result2 = findMd5WithPrefix(input, '000000')
 
-  return [result1, result2, 282749, 9962624]
+  return [result1, result2]
 }

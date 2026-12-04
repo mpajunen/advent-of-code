@@ -15,6 +15,6 @@ let solve (input: string array) =
     let result1 = frequent |> Seq.map Seq.last |> String.concat ""
     let result2 = frequent |> Seq.map Seq.head |> String.concat ""
 
-    result1, result2, "gyvwpxaz", "jucfoary"
+    result1, result2
 
 DayUtils.runDay solve

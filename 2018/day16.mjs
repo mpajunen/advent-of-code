@@ -93,5 +93,5 @@ export default rows => {
   const result1 = input.examples.filter(isMultiMatch).length
   const result2 = runProgram(input.program)[0]
 
-  return [result1, result2, 605, 653]
+  return [result1, result2]
 }

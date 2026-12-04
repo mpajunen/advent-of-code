@@ -5,10 +5,7 @@ def main():
     raw_data = day.read_input(8)
     instructions = create_instructions(raw_data)
 
-    day.solve_day(
-        instructions,
-        (solve, (2971, 4254)),
-    )
+    day.solve_day(instructions, solve)
 
 
 def create_instructions(raw):

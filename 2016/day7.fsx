@@ -47,6 +47,6 @@ let solve (input: string array) =
     let result1 = addresses |> Array.filter supportsTls |> Array.length
     let result2 = addresses |> Array.filter supportsSsl |> Array.length
 
-    result1, result2, 115, 231
+    result1, result2
 
 DayUtils.runDay solve

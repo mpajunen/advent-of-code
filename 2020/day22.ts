@@ -46,5 +46,5 @@ export default (rows: string[]) => {
   const result1 = score(play(input, false))
   const result2 = score(play(input, true))
 
-  return [result1, result2, 32629, 32519]
+  return [result1, result2]
 }

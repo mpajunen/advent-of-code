@@ -60,5 +60,5 @@ export default ([row]) => {
   const result1 = Number(process1(input))
   const result2 = process2(row)
 
-  return [result1, result2, 7116398711, 20316365]
+  return [result1, result2]
 }

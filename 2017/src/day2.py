@@ -4,11 +4,7 @@ import common.day as day
 def main():
     data = day.read_input(2)
 
-    day.solve_day(
-        data,
-        (check_solve, 45158),
-        (div_solve, 294),
-    )
+    day.solve_day(data, check_solve, div_solve)
 
 
 def checksum(line):

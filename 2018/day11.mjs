@@ -91,5 +91,5 @@ export default ([row]) => {
   const result1 = Vec2.toString(totals.findMax().point)
   const result2 = findLargest(cells, prefixSums).join(',')
 
-  return [result1, result2, '235,35', '142,265,7']
+  return [result1, result2]
 }

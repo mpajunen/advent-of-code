@@ -71,6 +71,6 @@ let solve (input: string array) =
     let result1 = getCosts map 1 3
     let result2 = getCosts map 4 10
 
-    result1, result2, 817, 925
+    result1, result2
 
 DayUtils.runDay solve

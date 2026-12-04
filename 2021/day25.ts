@@ -63,5 +63,5 @@ export default (rows: string[]) => {
 
   const result1 = stepsToStop(input)
 
-  return [result1, undefined, 582, undefined]
+  return [result1]
 }

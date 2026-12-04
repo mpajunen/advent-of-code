@@ -5,11 +5,7 @@ from common.grid_square import Dir, adjacent_all, move
 def main():
     search_square = 347991
 
-    day.solve_day(
-        search_square,
-        (solve_distance, 480),
-        (stress, 349975),
-    )
+    day.solve_day(search_square, solve_distance, stress)
 
 
 """ Original spiral

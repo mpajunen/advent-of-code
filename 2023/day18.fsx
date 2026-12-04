@@ -36,6 +36,6 @@ let solve (input: string array) =
     let result1 = input |> Array.map (getVec parse1) |> area
     let result2 = input |> Array.map (getVec parse2) |> area
 
-    result1, result2, 76387L, 250022188522074L
+    result1, result2
 
 DayUtils.runDay solve

@@ -9,8 +9,9 @@ let private inputDir (year: int) =
 let readInput (year: int, day: int) =
     Path.Combine(inputDir year, $"day{day}.txt") |> File.ReadAllLines
 
-/// Expected answers from `<year>/input/answers.txt`, where each line is `<day>: <part1> [<part2>]`.
-/// Empty if none are recorded for the day.
+/// Expected answers from `<year>/input/answers.txt`, where each line is `<day>: <part1> [<part2>]`,
+/// with `-` as a placeholder for an unknown answer. A multi-line answer is instead stored in
+/// `<year>/input/day<day>-answer<part>.txt`. Missing answers are `None`.
 let readAnswers (year: int, day: int) =
     let path = Path.Combine(inputDir year, "answers.txt")
 
@@ -20,10 +21,21 @@ let readAnswers (year: int, day: int) =
             Some(answers.Split(' ', StringSplitOptions.RemoveEmptyEntries))
         | _ -> None
 
-    if File.Exists path then
-        File.ReadAllLines path |> Array.tryPick parseLine |> Option.defaultValue [||]
-    else
-        [||]
+    let answers =
+        if File.Exists path then
+            File.ReadAllLines path |> Array.tryPick parseLine |> Option.defaultValue [||]
+        else
+            [||]
+
+    let readPart part =
+        let partPath = Path.Combine(inputDir year, $"day{day}-answer{part}.txt")
+
+        match Array.tryItem (part - 1) answers with
+        | Some answer when answer <> "-" -> Some answer
+        | _ when File.Exists partPath -> Some(File.ReadAllText partPath)
+        | _ -> None
+
+    readPart 1, readPart 2
 
 let extractParams () =
     let args = Environment.GetCommandLineArgs()
@@ -46,46 +58,29 @@ let private timed f =
 
 let private printElapsed = printfn "Elapsed Time: %d milliseconds"
 
-let private checkPart part (answers: string array) result =
+let private checkPart part expected result =
     printfn "%A" result
 
     let actual = string result
 
-    match Array.tryItem (part - 1) answers with
-    | Some expected when expected <> "" ->
-        if expected <> actual then
+    match expected with
+    | Some(expected: string) ->
+        if expected.Trim '\n' <> actual.Trim '\n' then
             printfn "Expected %s in part %d, got %s!" expected part actual
-    | _ ->
+    | None ->
         if actual <> "" then
             printfn "No answer recorded for part %d." part
 
-/// Used from 2024 onwards: results are checked against `<year>/input/answers.txt`.
+/// Used from 2024 onwards, run through `Program.fs`.
 let solveDay (solve: array<string> -> 'A1 * 'A2) date =
     let input = readInput date
-    let answers = readAnswers date
+    let expected1, expected2 = readAnswers date
 
     let (result1, result2), elapsed = timed (fun () -> solve input)
 
-    checkPart 1 answers result1
-    checkPart 2 answers result2
+    checkPart 1 expected1 result1
+    checkPart 2 expected2 result2
     printElapsed elapsed
 
-/// Legacy scripts (before 2024) return their expected values alongside the results.
-type SolveDay<'A1, 'A2> = array<string> -> 'A1 * 'A2 * 'A1 * 'A2
-
-let runDay (solve: SolveDay<_, _>) =
-    let input = extractParams () |> readInput
-
-    let (result1, result2, expected1, expected2), elapsed = timed (fun () -> solve input)
-
-    printfn "%A" result1
-
-    if result1 <> expected1 then
-        printfn "Expected %A in part 1, got %A!" expected1 result1
-
-    printfn "%A" result2
-
-    if result2 <> expected2 then
-        printfn "Expected %A in part 2, got %A!" expected2 result2
-
-    printElapsed elapsed
+/// Used by the standalone scripts before 2024, which infer the date from the script path.
+let runDay (solve: array<string> -> 'A1 * 'A2) = extractParams () |> solveDay solve

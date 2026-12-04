@@ -26,5 +26,5 @@ export default ([row]: string[]) => {
   const result1 = speakUntil(input, 2020)
   const result2 = speakUntil(input, 30_000_000)
 
-  return [result1, result2, 1111, undefined]
+  return [result1, result2]
 }

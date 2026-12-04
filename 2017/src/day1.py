@@ -4,11 +4,7 @@ import common.day as day
 def main():
     data = day.read_input(1, char_split=True)
 
-    day.solve_day(
-        data,
-        (solve, 997),
-        (solve_halfway, 1358),
-    )
+    day.solve_day(data, solve, solve_halfway)
 
 
 def solve(digits, offset=1):

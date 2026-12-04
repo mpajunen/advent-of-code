@@ -93,5 +93,5 @@ export default (rows: string[]) => {
   const result1 = getCount(cycleTimes(start, createCycle(3), 6))
   const result2 = getCount(cycleTimes(start, createCycle(4), 6))
 
-  return [result1, result2, 242, undefined]
+  return [result1, result2]
 }

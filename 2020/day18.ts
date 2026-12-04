@@ -63,5 +63,5 @@ export default (rows: string[]) => {
   const result1 = Num.sum(expressions.map(evalExpr))
   const result2 = Num.sum(expressions.map(evalNew))
 
-  return [result1, result2, 1451467526514, 224973686321527]
+  return [result1, result2]
 }

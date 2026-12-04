@@ -21,6 +21,6 @@ let solve (input: string array) =
     let result1 = orbits |> Array.sumBy (fst >> getParents >> Set.count)
     let result2 = (you - santa) + (santa - you) |> Set.count
 
-    result1, result2, 314247, 514
+    result1, result2
 
 DayUtils.runDay solve

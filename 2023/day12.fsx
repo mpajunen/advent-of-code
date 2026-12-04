@@ -38,6 +38,6 @@ let solve (input: string array) =
     let result1 = input |> Array.sumBy (parseRow >> countArrangements)
     let result2 = input |> Array.sumBy (parseRow >> unfold >> countArrangements)
 
-    result1, result2, 6488L, 815364548481L
+    result1, result2
 
 DayUtils.runDay solve

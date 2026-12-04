@@ -29,14 +29,6 @@ let solve (input: string array) =
     let result1 = Map.find '1' checkCounts * Map.find '2' checkCounts
     let result2 = Array.reduce combineLayers layers |> toImage
 
-    result1,
-    result2,
-    1806,
-    "  ##  ##  #### ###   ##  
-   # #  # #    #  # #  # 
-   # #  # ###  #  # #  # 
-   # #### #    ###  #### 
-#  # #  # #    # #  #  # 
- ##  #  # #    #  # #  # "
+    result1, result2
 
 DayUtils.runDay solve

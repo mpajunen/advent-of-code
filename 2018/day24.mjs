@@ -127,5 +127,5 @@ export default rows => {
   const result1 = getTotalCounts(normalFight).infection
   const result2 = getTotalCounts(boostFight).system
 
-  return [result1, result2, 22083, 8975]
+  return [result1, result2]
 }

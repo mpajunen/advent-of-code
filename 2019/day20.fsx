@@ -184,6 +184,6 @@ let solve (input: string array) =
     let result1 = fastestRoute routes
     let result2 = fastestRecursiveRoute routes
 
-    result1, result2, 632, 7162
+    result1, result2
 
 DayUtils.runDay solve

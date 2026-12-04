@@ -38,5 +38,5 @@ export default (rows: string[]) => {
   const result1 = rules.filter(r => canHold(r.contains)).length
   const result2 = getCount(MAIN_COLOR) - 1
 
-  return [result1, result2, 274, 158730]
+  return [result1, result2]
 }
