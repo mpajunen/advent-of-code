@@ -47,4 +47,4 @@ let solve =
         let result1 = bytes[..1024] |> getPathLength
         let result2 = bytes |> getFirstBlockerIndex |> (fun index -> bytes[index].toString)
 
-        result1, result2, 384, "36,10")
+        result1, result2)

@@ -15,4 +15,4 @@ let solve =
         let result1 = Array.zip left right |> Array.sumBy (fun (l, r) -> abs (r - l))
         let result2 = left |> Array.sumBy (fun l -> l * countOf l rightCounts)
 
-        result1, result2, 2742123, 21328497)
+        result1, result2)

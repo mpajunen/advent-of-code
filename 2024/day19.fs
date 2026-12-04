@@ -23,4 +23,4 @@ let solve =
         let result1 = counts |> Array.filter (fun c -> c > 0) |> Array.length
         let result2 = counts |> Array.sum
 
-        result1, result2, 247, 692596560138745L)
+        result1, result2)

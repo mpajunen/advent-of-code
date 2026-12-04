@@ -30,4 +30,4 @@ let solve =
         let result1 = path |> getCheatCount 2
         let result2 = path |> getCheatCount 20
 
-        result1, result2, 1409, 1012821)
+        result1, result2)

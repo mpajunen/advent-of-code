@@ -20,4 +20,4 @@ let solve =
         let result1 = levels |> Array.filter isSafe |> Array.length
         let result2 = levels |> Array.filter isSafeDampened |> Array.length
 
-        result1, result2, 402, 455)
+        result1, result2)

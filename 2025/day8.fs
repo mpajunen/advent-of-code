@@ -61,4 +61,4 @@ let solve =
         let result1 = connections |> List.take 1000 |> groupPoints |> fst |> combineLargest
         let result2 = connections |> groupPoints |> snd |> getConnectionCombo points
 
-        result1, result2, 181584, 8465902405L)
+        result1, result2)

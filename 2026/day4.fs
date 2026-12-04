@@ -20,4 +20,4 @@ let solve =
         let result1 = barcodes |> Array.sumBy shortestLength
         let result2 = barcodes |> Array.concat |> shortestLength
 
-        result1, result2, 8046, 1855)
+        result1, result2)

@@ -27,4 +27,4 @@ let solve =
         let result1 = valid |> Array.sumBy fst
         let result2 = valid2 |> Array.sumBy fst |> (+) result1
 
-        result1, result2, 1620690235709L, 145397611075341L)
+        result1, result2)

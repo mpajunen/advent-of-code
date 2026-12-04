@@ -21,4 +21,4 @@ let solve =
             Array.allPairs locks keys
             |> Array.sumBy (fun ((_, l), (_, k)) -> if fitsLock l k then 1 else 0)
 
-        result1, (), 3162, ())
+        result1, ())

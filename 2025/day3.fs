@@ -15,4 +15,4 @@ let solve =
         let result1 = input |> Array.sumBy (Seq.toList >> getBatteries 2 >> totalJoltage)
         let result2 = input |> Array.sumBy (Seq.toList >> getBatteries 12 >> totalJoltage)
 
-        result1, result2, 17087L, 169019504359949L)
+        result1, result2)

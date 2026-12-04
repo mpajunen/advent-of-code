@@ -30,4 +30,4 @@ let solve =
 
         let result1 = minimumFit
 
-        result1, (), 454, ())
+        result1, ())

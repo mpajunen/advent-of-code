@@ -44,4 +44,4 @@ let solve =
         let result1 = grid |> gridMatches xmasPatterns
         let result2 = grid |> gridMatches masXPatterns
 
-        result1, result2, 2571, 1992)
+        result1, result2)

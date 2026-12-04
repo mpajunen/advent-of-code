@@ -24,4 +24,4 @@ let solve =
         let result1 = ranges |> Array.sumBy (getInvalid 2 >> List.sum)
         let result2 = ranges |> Array.sumBy (getAllInvalid >> List.sum)
 
-        result1, result2, 023534117921L, 31755323497L)
+        result1, result2)

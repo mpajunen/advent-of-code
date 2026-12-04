@@ -42,4 +42,4 @@ let solve =
         let result1 = available |> Array.filter (isFresh ranges) |> Array.length
         let result2 = ranges |> List.sumBy _.size
 
-        result1, result2, 679, 358155203664116L)
+        result1, result2)

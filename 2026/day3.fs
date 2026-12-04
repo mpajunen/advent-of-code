@@ -37,4 +37,4 @@ let solve =
         let result1 = grid |> squareCount false
         let result2 = grid |> squareCount true
 
-        result1, result2, 343, 1413)
+        result1, result2)

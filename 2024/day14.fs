@@ -61,4 +61,4 @@ let solve =
         let result1 = robots |> getPositionsAfter 100 |> getSafetyFactor
         let result2 = robots |> findChristmasTreeTime
 
-        result1, result2, 232253028, 8179)
+        result1, result2)

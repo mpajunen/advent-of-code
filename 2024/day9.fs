@@ -67,4 +67,4 @@ let solve =
         let result1 = blockSizes |> compactChecksum true
         let result2 = blockSizes |> compactChecksum false
 
-        result1, result2, 6241633730082L, 6265268809555L)
+        result1, result2)

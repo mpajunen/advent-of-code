@@ -60,4 +60,4 @@ let solve =
         let result1 = graph |> getTriplets |> List.filter hasTStart |> List.length
         let result2 = graph |> getLargest |> String.concat ","
 
-        result1, result2, 1175, "bw,dr,du,ha,mm,ov,pj,qh,tz,uv,vq,wq,xw")
+        result1, result2)

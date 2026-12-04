@@ -32,4 +32,4 @@ let solve =
 
         let result2 = rotations |> Array.fold totalPasses (START, 0) |> snd
 
-        result1, result2, 1097, 7101)
+        result1, result2)

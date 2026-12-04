@@ -47,4 +47,4 @@ let solve =
         let result1 = fences |> List.map List.length |> List.map2 (*) sizes |> List.sum
         let result2 = fences |> List.map sideCount |> List.map2 (*) sizes |> List.sum
 
-        result1, result2, 1363484, 838988)
+        result1, result2)

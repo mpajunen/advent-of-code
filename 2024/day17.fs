@@ -89,4 +89,4 @@ let solve =
         let result1 = registers |> run program |> List.map string |> String.concat ","
         let result2 = findInitialValue program registers
 
-        result1, result2, "6,5,4,7,1,6,0,3,1", 106086382266778L)
+        result1, result2)

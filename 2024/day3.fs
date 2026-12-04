@@ -16,4 +16,4 @@ let solve =
         let result1 = mults |> List.sumBy fst
         let result2 = mults |> List.filter snd |> List.sumBy fst
 
-        result1, result2, 156388521, 75920122)
+        result1, result2)

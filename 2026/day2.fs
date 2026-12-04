@@ -28,4 +28,4 @@ let solve =
         let result1 = input[0] |> Seq.toList |> travel 'r'
         let result2 = input[0] |> Seq.toList |> List.countBy id |> travelLong 'r'
 
-        result1, result2, 3411, 5623)
+        result1, result2)

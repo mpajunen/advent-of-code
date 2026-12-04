@@ -39,4 +39,4 @@ let solve =
         let result1 = antennaPairs |> getAntinodeCount (pairBasicNodes grid)
         let result2 = antennaPairs |> getAntinodeCount (pairHarmonicNodes grid)
 
-        result1, result2, 413, 1417)
+        result1, result2)

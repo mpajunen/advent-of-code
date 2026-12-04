@@ -28,4 +28,4 @@ let solve =
         let result1 = problems |> Array.sumBy (fun (op, rows, _) -> Array.reduce op rows)
         let result2 = problems |> Array.sumBy (fun (op, _, cols) -> Array.reduce op cols)
 
-        result1, result2, 4405895212738L, 7450962489289L)
+        result1, result2)

@@ -214,4 +214,4 @@ let solve =
         let result1 = machines |> Array.sumBy getIndicatorMinPresses
         let result2 = machines |> Array.sumBy getJoltageMinPresses
 
-        result1, result2, 520, 20626)
+        result1, result2)

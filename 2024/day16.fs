@@ -69,4 +69,4 @@ let solve =
         let result1 = snd finish[0]
         let result2 = getBestPlaces finish routes |> List.length
 
-        result1, result2, 114476, 508)
+        result1, result2)

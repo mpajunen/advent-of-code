@@ -70,4 +70,4 @@ let solve =
         let result1 = makeMoves map moves |> boxGpsSum
         let result2 = makeMoves scaledMap moves |> boxGpsSum
 
-        result1, result2, 1527563, 1521635)
+        result1, result2)

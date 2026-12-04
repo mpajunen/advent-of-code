@@ -23,4 +23,4 @@ let solve =
         let result1 = getPathCount paths (true, true) "you"
         let result2 = getPathCount paths (false, false) "svr"
 
-        result1, result2, 696, 473741288064360L)
+        result1, result2)

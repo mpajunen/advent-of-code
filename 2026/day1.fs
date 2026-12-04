@@ -9,4 +9,4 @@ let solve =
         let result1 = common[0..2] |> Array.reduce (*)
         let result2 = common[^2..] |> Array.reduce (*)
 
-        result1, result2, 281965740, 143638748)
+        result1, result2)

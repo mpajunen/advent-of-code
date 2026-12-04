@@ -31,4 +31,4 @@ let solve =
         // General solution would require checking that the area is actually inside the shape
         let result2 = rectangles |> Array.find (noIntersects edges) |> areaSize
 
-        result1, result2, 4767418746L, 1461987144L)
+        result1, result2)

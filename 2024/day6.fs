@@ -40,4 +40,4 @@ let solve =
         let result1 = positions |> List.length
         let result2 = positions |> findBlockPositions map |> List.length
 
-        result1, result2, 5177, 1686)
+        result1, result2)

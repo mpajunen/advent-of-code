@@ -25,4 +25,4 @@ let solve =
         let result1 = grid |> score true
         let result2 = grid |> score false
 
-        result1, result2, 574, 1238)
+        result1, result2)

@@ -20,4 +20,4 @@ let solve =
         let result1 = correct |> Array.sumBy middle
         let result2 = incorrect |> Array.map (sortUpdate rules) |> Array.sumBy middle
 
-        result1, result2, 4662, 5900)
+        result1, result2)

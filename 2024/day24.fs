@@ -141,4 +141,4 @@ let solve =
         let result1 = getOutDecimal initial gates
         let result2 = findInvalidGates gates |> List.sort |> String.concat ","
 
-        result1, result2, 55114892239566L, "cdj,dhm,gfm,mrb,qjd,z08,z16,z32")
+        result1, result2)

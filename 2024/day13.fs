@@ -57,4 +57,4 @@ let solve =
         let result1 = machines |> Array.sumBy machineCost
         let result2 = machines |> Array.sumBy (fixTarget >> machineCost)
 
-        result1, result2, 29023L, 96787395375634L)
+        result1, result2)

@@ -7,7 +7,7 @@ module Program =
         | _ -> failwith $"Invalid year: {year}"
 
     let runDay date =
-        DayUtils.readInput date |> getSolver date
+        getSolver date date
 
     let runYear year =
         for day in 1..25 do

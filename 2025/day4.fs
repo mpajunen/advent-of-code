@@ -24,4 +24,4 @@ let solve =
         let result1 = grid |> getAccessible |> List.length
         let result2 = grid |> getRemovableCount
 
-        result1, result2, 1527, 8690)
+        result1, result2)

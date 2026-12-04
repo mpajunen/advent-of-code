@@ -54,4 +54,4 @@ let solve =
         let result1 = allSecrets |> Array.sumBy Array.last
         let result2 = allSecrets |> getCounts |> _.Values |> Seq.max
 
-        result1, result2, 16619522798L, 1854L)
+        result1, result2)

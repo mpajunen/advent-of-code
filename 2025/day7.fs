@@ -55,4 +55,4 @@ let solve =
         let result1 = combined.Splits
         let result2 = combined.Timelines
 
-        result1, result2, 1585, 16716444407407L)
+        result1, result2)
