@@ -6,8 +6,10 @@ open System.IO
 let private inputDir (year: int) =
     Path.Combine(__SOURCE_DIRECTORY__, "..", string year, "input")
 
-let readInput (year: int, day: int) =
-    Path.Combine(inputDir year, $"day{day}.txt") |> File.ReadAllLines
+let private inputPath (year: int, day: int) =
+    Path.Combine(inputDir year, $"day{day}.txt")
+
+let readInput = inputPath >> File.ReadAllLines
 
 /// Expected answers from `<year>/input/answers.txt`, where each line is `<day>: <part1> [<part2>]`,
 /// with `-` as a placeholder for an unknown answer. A multi-line answer is instead stored in
@@ -73,14 +75,18 @@ let private checkPart part expected result =
 
 /// Used from 2024 onwards, run through `Program.fs`.
 let solveDay (solve: array<string> -> 'A1 * 'A2) date =
-    let input = readInput date
-    let expected1, expected2 = readAnswers date
+    if File.Exists(inputPath date) then
+        let input = readInput date
+        let expected1, expected2 = readAnswers date
 
-    let (result1, result2), elapsed = timed (fun () -> solve input)
+        let (result1, result2), elapsed = timed (fun () -> solve input)
 
-    checkPart 1 expected1 result1
-    checkPart 2 expected2 result2
-    printElapsed elapsed
+        checkPart 1 expected1 result1
+        checkPart 2 expected2 result2
+        printElapsed elapsed
+    else
+        let year, day = date
+        printfn "No input for %d day %d." year day
 
 /// Used by the standalone scripts before 2024, which infer the date from the script path.
 let runDay (solve: array<string> -> 'A1 * 'A2) = extractParams () |> solveDay solve
