@@ -52,13 +52,12 @@ let combineLargest = getCounts >> Array.take 3 >> Array.reduce (*)
 
 let getConnectionCombo (points: Vec[]) (a, b) = points[a].X * points[b].X
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let points = input |> Array.map Vec.parse
+let solve (input: string array) =
+    let points = input |> Array.map Vec.parse
 
-        let connections = getConnections points
+    let connections = getConnections points
 
-        let result1 = connections |> List.take 1000 |> groupPoints |> fst |> combineLargest
-        let result2 = connections |> groupPoints |> snd |> getConnectionCombo points
+    let result1 = connections |> List.take 1000 |> groupPoints |> fst |> combineLargest
+    let result2 = connections |> groupPoints |> snd |> getConnectionCombo points
 
-        result1, result2)
+    result1, result2

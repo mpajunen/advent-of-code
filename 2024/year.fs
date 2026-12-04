@@ -3,28 +3,28 @@ module Year2024.Year
 open Year2024
 
 let solvers =
-    [| Day1.solve
-       Day2.solve
-       Day3.solve
-       Day4.solve
-       Day5.solve
-       Day6.solve
-       Day7.solve
-       Day8.solve
-       Day9.solve
-       Day10.solve
-       Day11.solve
-       Day12.solve
-       Day13.solve
-       Day14.solve
-       Day15.solve
-       Day16.solve
-       Day17.solve
-       Day18.solve
-       Day19.solve
-       Day20.solve
-       Day21.solve
-       Day22.solve
-       Day23.solve
-       Day24.solve
-       Day25.solve |]
+    [| DayUtils.solveDay Day1.solve
+       DayUtils.solveDay Day2.solve
+       DayUtils.solveDay Day3.solve
+       DayUtils.solveDay Day4.solve
+       DayUtils.solveDay Day5.solve
+       DayUtils.solveDay Day6.solve
+       DayUtils.solveDay Day7.solve
+       DayUtils.solveDay Day8.solve
+       DayUtils.solveDay Day9.solve
+       DayUtils.solveDay Day10.solve
+       DayUtils.solveDay Day11.solve
+       DayUtils.solveDay Day12.solve
+       DayUtils.solveDay Day13.solve
+       DayUtils.solveDay Day14.solve
+       DayUtils.solveDay Day15.solve
+       DayUtils.solveDay Day16.solve
+       DayUtils.solveDay Day17.solve
+       DayUtils.solveDay Day18.solve
+       DayUtils.solveDay Day19.solve
+       DayUtils.solveDay Day20.solve
+       DayUtils.solveDay Day21.solve
+       DayUtils.solveDay Day22.solve
+       DayUtils.solveDay Day23.solve
+       DayUtils.solveDay Day24.solve
+       DayUtils.solveDay Day25.solve |]

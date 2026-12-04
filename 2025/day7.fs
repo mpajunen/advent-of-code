@@ -48,11 +48,10 @@ let propagateBeams grid =
             Splits = 0
             Timelines = 1L } ]
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let combined = input |> array2D |> propagateBeams
+let solve (input: string array) =
+    let combined = input |> array2D |> propagateBeams
 
-        let result1 = combined.Splits
-        let result2 = combined.Timelines
+    let result1 = combined.Splits
+    let result2 = combined.Timelines
 
-        result1, result2)
+    result1, result2

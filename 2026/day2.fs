@@ -23,9 +23,8 @@ let rec travelLong current =
 
         distance current next + (count - 1) * Map.count wps + travelLong next remaining
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let result1 = input[0] |> Seq.toList |> travel 'r'
-        let result2 = input[0] |> Seq.toList |> List.countBy id |> travelLong 'r'
+let solve (input: string array) =
+    let result1 = input[0] |> Seq.toList |> travel 'r'
+    let result2 = input[0] |> Seq.toList |> List.countBy id |> travelLong 'r'
 
-        result1, result2)
+    result1, result2

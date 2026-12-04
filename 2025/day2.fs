@@ -17,11 +17,10 @@ let getAllInvalid (range: int64[]) =
     |> List.collect (fun parts -> getInvalid parts range)
     |> List.distinct
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let ranges = input[0] |> parseRanges
+let solve (input: string array) =
+    let ranges = input[0] |> parseRanges
 
-        let result1 = ranges |> Array.sumBy (getInvalid 2 >> List.sum)
-        let result2 = ranges |> Array.sumBy (getAllInvalid >> List.sum)
+    let result1 = ranges |> Array.sumBy (getInvalid 2 >> List.sum)
+    let result2 = ranges |> Array.sumBy (getAllInvalid >> List.sum)
 
-        result1, result2)
+    result1, result2

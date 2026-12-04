@@ -16,11 +16,10 @@ let getPathCount paths =
 
     Func.memoizeRec2 getCount
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let paths = input |> Array.map parseRow |> Map.ofArray
+let solve (input: string array) =
+    let paths = input |> Array.map parseRow |> Map.ofArray
 
-        let result1 = getPathCount paths (true, true) "you"
-        let result2 = getPathCount paths (false, false) "svr"
+    let result1 = getPathCount paths (true, true) "you"
+    let result2 = getPathCount paths (false, false) "svr"
 
-        result1, result2)
+    result1, result2

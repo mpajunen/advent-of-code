@@ -30,11 +30,10 @@ let squareCount rotate grid =
 
     grid |> Grid.mapi cellCount |> Grid.values |> Seq.sum
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let grid = input |> Grid.fromRows
+let solve (input: string array) =
+    let grid = input |> Grid.fromRows
 
-        let result1 = grid |> squareCount false
-        let result2 = grid |> squareCount true
+    let result1 = grid |> squareCount false
+    let result2 = grid |> squareCount true
 
-        result1, result2)
+    result1, result2

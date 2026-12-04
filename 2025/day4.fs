@@ -17,11 +17,10 @@ let rec getRemovableCount grid =
 
         accessible.Length + getRemovableCount grid
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let grid = input |> Grid.fromRows
+let solve (input: string array) =
+    let grid = input |> Grid.fromRows
 
-        let result1 = grid |> getAccessible |> List.length
-        let result2 = grid |> getRemovableCount
+    let result1 = grid |> getAccessible |> List.length
+    let result2 = grid |> getRemovableCount
 
-        result1, result2)
+    result1, result2

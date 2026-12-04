@@ -47,11 +47,10 @@ let getCounts allSecrets =
 
     counts
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let allSecrets = input |> Array.map (int64 >> getSecrets)
+let solve (input: string array) =
+    let allSecrets = input |> Array.map (int64 >> getSecrets)
 
-        let result1 = allSecrets |> Array.sumBy Array.last
-        let result2 = allSecrets |> getCounts |> _.Values |> Seq.max
+    let result1 = allSecrets |> Array.sumBy Array.last
+    let result2 = allSecrets |> getCounts |> _.Values |> Seq.max
 
-        result1, result2)
+    result1, result2

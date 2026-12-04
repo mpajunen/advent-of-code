@@ -13,11 +13,10 @@ let isRepeatingLength (barcode: char[]) length =
 let shortestLength (barcode: char[]) =
     [ 1 .. barcode.Length ] |> List.find (isRepeatingLength barcode)
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let barcodes = input |> Array.map Seq.toArray
+let solve (input: string array) =
+    let barcodes = input |> Array.map Seq.toArray
 
-        let result1 = barcodes |> Array.sumBy shortestLength
-        let result2 = barcodes |> Array.concat |> shortestLength
+    let result1 = barcodes |> Array.sumBy shortestLength
+    let result2 = barcodes |> Array.concat |> shortestLength
 
-        result1, result2)
+    result1, result2

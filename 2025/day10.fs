@@ -207,11 +207,10 @@ let getJoltageMinPresses machine =
     |> NumericSolver.getMinTotal termMaximums
     |> List.sumBy snd
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let machines = input |> Array.map parseRow
+let solve (input: string array) =
+    let machines = input |> Array.map parseRow
 
-        let result1 = machines |> Array.sumBy getIndicatorMinPresses
-        let result2 = machines |> Array.sumBy getJoltageMinPresses
+    let result1 = machines |> Array.sumBy getIndicatorMinPresses
+    let result2 = machines |> Array.sumBy getJoltageMinPresses
 
-        result1, result2)
+    result1, result2

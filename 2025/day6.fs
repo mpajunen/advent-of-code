@@ -21,11 +21,10 @@ let parseInput =
     >> Collection.splitOn (Seq.forall ((=) ' '))
     >> Array.map parseProblem
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let problems = parseInput input
+let solve (input: string array) =
+    let problems = parseInput input
 
-        let result1 = problems |> Array.sumBy (fun (op, rows, _) -> Array.reduce op rows)
-        let result2 = problems |> Array.sumBy (fun (op, _, cols) -> Array.reduce op cols)
+    let result1 = problems |> Array.sumBy (fun (op, rows, _) -> Array.reduce op rows)
+    let result2 = problems |> Array.sumBy (fun (op, _, cols) -> Array.reduce op cols)
 
-        result1, result2)
+    result1, result2

@@ -33,13 +33,12 @@ let rec combineRanges =
 
 let isFresh ranges id = List.exists (Range.contains id) ranges
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let allRanges, available = parseInput input
+let solve (input: string array) =
+    let allRanges, available = parseInput input
 
-        let ranges = allRanges |> Array.sortBy _.min |> Array.toList |> combineRanges
+    let ranges = allRanges |> Array.sortBy _.min |> Array.toList |> combineRanges
 
-        let result1 = available |> Array.filter (isFresh ranges) |> Array.length
-        let result2 = ranges |> List.sumBy _.size
+    let result1 = available |> Array.filter (isFresh ranges) |> Array.length
+    let result2 = ranges |> List.sumBy _.size
 
-        result1, result2)
+    result1, result2

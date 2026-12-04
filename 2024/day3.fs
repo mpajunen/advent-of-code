@@ -9,11 +9,10 @@ let rec getMults enabled =
         | _ -> (int a * int b, enabled) :: getMults enabled rest
     | _ -> []
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let mults = input |> String.concat "" |> getMults true
+let solve (input: string array) =
+    let mults = input |> String.concat "" |> getMults true
 
-        let result1 = mults |> List.sumBy fst
-        let result2 = mults |> List.filter snd |> List.sumBy fst
+    let result1 = mults |> List.sumBy fst
+    let result2 = mults |> List.filter snd |> List.sumBy fst
 
-        result1, result2)
+    result1, result2

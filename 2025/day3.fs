@@ -10,9 +10,8 @@ let getBatteries count (bank: char list) =
 
 let totalJoltage = List.fold (fun acc c -> acc * 10L + int64 c - int64 '0') 0L
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let result1 = input |> Array.sumBy (Seq.toList >> getBatteries 2 >> totalJoltage)
-        let result2 = input |> Array.sumBy (Seq.toList >> getBatteries 12 >> totalJoltage)
+let solve (input: string array) =
+    let result1 = input |> Array.sumBy (Seq.toList >> getBatteries 2 >> totalJoltage)
+    let result2 = input |> Array.sumBy (Seq.toList >> getBatteries 12 >> totalJoltage)
 
-        result1, result2)
+    result1, result2

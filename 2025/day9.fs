@@ -20,15 +20,14 @@ let noIntersects edges area =
 let getRectangles =
     Array.map toArea >> Array.distinct >> Array.sortByDescending areaSize
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let tiles = input |> Array.map Vec.fromString
+let solve (input: string array) =
+    let tiles = input |> Array.map Vec.fromString
 
-        let rectangles = Array.allPairs tiles tiles |> getRectangles
-        let edges = Array.append tiles [| tiles[0] |] |> Array.pairwise |> Array.map toArea
+    let rectangles = Array.allPairs tiles tiles |> getRectangles
+    let edges = Array.append tiles [| tiles[0] |] |> Array.pairwise |> Array.map toArea
 
-        let result1 = rectangles[0] |> areaSize
-        // General solution would require checking that the area is actually inside the shape
-        let result2 = rectangles |> Array.find (noIntersects edges) |> areaSize
+    let result1 = rectangles[0] |> areaSize
+    // General solution would require checking that the area is actually inside the shape
+    let result2 = rectangles |> Array.find (noIntersects edges) |> areaSize
 
-        result1, result2)
+    result1, result2

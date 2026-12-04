@@ -23,13 +23,12 @@ let rotationPasses dial rotation =
 let totalPasses (dial, passes) rotation =
     rotate dial rotation, passes + rotationPasses dial rotation
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let rotations = input |> Array.map parseRow
+let solve (input: string array) =
+    let rotations = input |> Array.map parseRow
 
-        let result1 =
-            rotations |> Array.scan rotate START |> Array.filter ((=) 0) |> Array.length
+    let result1 =
+        rotations |> Array.scan rotate START |> Array.filter ((=) 0) |> Array.length
 
-        let result2 = rotations |> Array.fold totalPasses (START, 0) |> snd
+    let result2 = rotations |> Array.fold totalPasses (START, 0) |> snd
 
-        result1, result2)
+    result1, result2

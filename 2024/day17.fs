@@ -82,11 +82,10 @@ let findInitialValue program registers =
 
     findDigits [] |> List.head |> getA
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let registers, program = input |> parseComputer
+let solve (input: string array) =
+    let registers, program = input |> parseComputer
 
-        let result1 = registers |> run program |> List.map string |> String.concat ","
-        let result2 = findInitialValue program registers
+    let result1 = registers |> run program |> List.map string |> String.concat ","
+    let result2 = findInitialValue program registers
 
-        result1, result2)
+    result1, result2

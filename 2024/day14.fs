@@ -54,11 +54,10 @@ let findChristmasTreeTime robots =
 
     findTime 1
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let robots = input |> Array.map parseRobot
+let solve (input: string array) =
+    let robots = input |> Array.map parseRobot
 
-        let result1 = robots |> getPositionsAfter 100 |> getSafetyFactor
-        let result2 = robots |> findChristmasTreeTime
+    let result1 = robots |> getPositionsAfter 100 |> getSafetyFactor
+    let result2 = robots |> findChristmasTreeTime
 
-        result1, result2)
+    result1, result2

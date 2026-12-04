@@ -31,12 +31,11 @@ let pairHarmonicNodes grid (a, b) =
 let getAntinodeCount getForPair =
     Seq.collect getForPair >> Seq.distinct >> Seq.length
 
-let solve =
-    DayUtils.solveDay (fun input ->
-        let grid = input |> Grid.fromRows
-        let antennaPairs = grid |> getAntennas |> getAntennaPairs
+let solve (input: string array) =
+    let grid = input |> Grid.fromRows
+    let antennaPairs = grid |> getAntennas |> getAntennaPairs
 
-        let result1 = antennaPairs |> getAntinodeCount (pairBasicNodes grid)
-        let result2 = antennaPairs |> getAntinodeCount (pairHarmonicNodes grid)
+    let result1 = antennaPairs |> getAntinodeCount (pairBasicNodes grid)
+    let result2 = antennaPairs |> getAntinodeCount (pairHarmonicNodes grid)
 
-        result1, result2)
+    result1, result2
