@@ -33,7 +33,4 @@ let squareCount rotate grid =
 let solve (input: string array) =
     let grid = input |> Grid.fromRows
 
-    let result1 = grid |> squareCount false
-    let result2 = grid |> squareCount true
-
-    result1, result2
+    grid |> squareCount false, grid |> squareCount true

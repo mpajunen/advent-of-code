@@ -16,7 +16,4 @@ let shortestLength (barcode: char[]) =
 let solve (input: string array) =
     let barcodes = input |> Array.map Seq.toArray
 
-    let result1 = barcodes |> Array.sumBy shortestLength
-    let result2 = barcodes |> Array.concat |> shortestLength
-
-    result1, result2
+    barcodes |> Array.sumBy shortestLength, barcodes |> Array.concat |> shortestLength

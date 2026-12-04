@@ -5,7 +5,4 @@ let mostCommon = Array.countBy id >> Array.sortByDescending snd >> Array.map fst
 let solve (input: string array) =
     let common = input |> Array.map int |> mostCommon
 
-    let result1 = common[0..2] |> Array.reduce (*)
-    let result2 = common[^2..] |> Array.reduce (*)
-
-    result1, result2
+    common[0..2] |> Array.reduce (*), common[^2..] |> Array.reduce (*)
