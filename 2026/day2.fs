@@ -1,13 +1,10 @@
 module Year2026.Day2
 
-let wps = "roygbv" |> Seq.indexed |> Seq.map (fun (i, c) -> c, i) |> Map
+let colors = "roygbv"
 
-
-let diff source target =
-    Map.find target wps - Map.find source wps
-
-let distance source target =
-    (diff source target + Map.count wps - 1) % Map.count wps + 1
+let distance (source: char) (target: char) =
+    (colors.IndexOf target - colors.IndexOf source + colors.Length - 1) % colors.Length
+    + 1
 
 let rec travel current =
     function
@@ -21,7 +18,7 @@ let rec travelLong current =
         let next, count = counts |> List.maxBy (fst >> distance current)
         let remaining = counts |> List.filter (fst >> (<>) next)
 
-        distance current next + (count - 1) * Map.count wps + travelLong next remaining
+        distance current next + (count - 1) * colors.Length + travelLong next remaining
 
 let solve (input: string array) =
     input[0] |> Seq.toList |> travel 'r', input[0] |> Seq.toList |> List.countBy id |> travelLong 'r'
