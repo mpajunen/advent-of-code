@@ -1,16 +1,18 @@
 module Program =
-    let getSolver (year, day) =
+    let getSolvers year =
         match year with
-        | 2024 -> Year2024.Year.solvers[day - 1]
-        | 2025 -> Year2025.Year.solvers[day - 1]
-        | 2026 -> Year2026.Year.solvers[day - 1]
+        | 2024 -> Year2024.Year.solvers
+        | 2025 -> Year2025.Year.solvers
+        | 2026 -> Year2026.Year.solvers
         | _ -> failwith $"Invalid year: {year}"
 
-    let runDay date =
-        getSolver date date
+    let runDay (year, day) =
+        match getSolvers year |> Array.tryItem (day - 1) with
+        | Some solve -> solve (year, day)
+        | None -> printfn "No solution for %d day %d." year day
 
     let runYear year =
-        for day in 1..25 do
+        for day in 1 .. getSolvers year |> Array.length do
             printfn "----------------------------------------"
             printfn "%d: Day %d" year day
             runDay (year, day)
