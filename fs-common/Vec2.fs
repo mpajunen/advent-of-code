@@ -12,6 +12,12 @@ type Vec =
         { X = vec.X * multiplier
           Y = vec.Y * multiplier }
 
+    static member inline (/)(vec: Vec, divisor: int) =
+        { X = vec.X / divisor
+          Y = vec.Y / divisor }
+
+    static member inline negate(v: Vec) = { X = -v.X; Y = -v.Y }
+
     static member inline length(v: Vec) = abs v.X + abs v.Y
 
     static member inline manhattan (a: Vec) (b: Vec) = abs (a.X - b.X) + abs (a.Y - b.Y)
@@ -23,10 +29,10 @@ type Vec =
 
     member inline v.toString = $"{v.X},{v.Y}"
 
-let origin = { X = 0; Y = 0 }
-
 module Vec =
     let create y x = { X = x; Y = y }
+
+    let origin = { X = 0; Y = 0 }
 
     let unitsCardinal =
         [ 1, 0; 0, 1; -1, 0; 0, -1 ] |> List.map (fun (x, y) -> { X = x; Y = y })
@@ -135,8 +141,7 @@ module Move =
     let adjacent (point: Vec) =
         Vec.unitsCardinal |> List.map ((+) point)
 
-    let adjacentAll (point: Vec) =
-        Vec.unitsAll |> List.map ((+) point)
+    let adjacentAll (point: Vec) = Vec.unitsAll |> List.map ((+) point)
 
 type Actor = { Position: Vec; Facing: Dir }
 

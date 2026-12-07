@@ -25,7 +25,7 @@ let getPathLength bytes =
             rest @ next |> findPath
         | _ :: rest -> rest |> findPath
 
-    findPath [ origin, 0 ]
+    findPath [ Vec.origin, 0 ]
 
 let binarySearch predicate low high =
     let rec find low high =
