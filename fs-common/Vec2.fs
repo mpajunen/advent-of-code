@@ -98,6 +98,22 @@ type Dir =
 
     static member (-)(a: Vec, b: Dir) = a - Dir.unit b
 
+module Dir =
+    let all = [ Dir.Right; Dir.Down; Dir.Left; Dir.Up ]
+
+    let oppositeDir =
+        Map [ Dir.Right, Dir.Left; Dir.Left, Dir.Right; Dir.Up, Dir.Down; Dir.Down, Dir.Up ]
+
+    let opposite d = Map.find d oppositeDir
+
+    let fromVec =
+        function
+        | v when v = Dir.unit Dir.Right -> Dir.Right
+        | v when v = Dir.unit Dir.Left -> Dir.Left
+        | v when v = Dir.unit Dir.Up -> Dir.Up
+        | v when v = Dir.unit Dir.Down -> Dir.Down
+        | _ -> failwith "Invalid direction"
+
 type Turn =
     | Left
     | Right
