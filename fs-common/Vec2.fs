@@ -292,3 +292,18 @@ module Grid =
 
         [| for row in 0 .. Array2D.length1 grid - 1 -> rowToString row |]
         |> String.concat "\n"
+
+    let distanceMap (isAccessible: Vec -> bool) (from: Vec) : Map<Vec, int> =
+        let mutable distances = Map.empty
+
+        let rec buildCosts cost p =
+            if cost < (Map.tryFind p distances |> Option.defaultValue System.Int32.MaxValue) then
+                distances <- Map.add p cost distances
+
+                for next in Move.adjacent p do
+                    if isAccessible next then
+                        buildCosts (cost + 1) next
+
+        buildCosts 0 from
+
+        distances

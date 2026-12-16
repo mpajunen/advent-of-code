@@ -10,17 +10,7 @@ let isAccessible region =
     Grid.tryGet region >> Option.exists ((<>) '#')
 
 let buildSubRegion map shelter =
-    let mutable costs = Map.empty
-
-    let rec buildCosts cost p =
-        if cost < (Map.tryFind p costs |> Option.defaultValue 999_999) then
-            costs <- Map.add p cost costs
-
-            for next in Move.adjacent p do
-                if isAccessible map next then
-                    buildCosts (cost + 1) next
-
-    buildCosts 0 shelter
+    let costs = Grid.distanceMap (isAccessible map) shelter
 
     let robot =
         Grid.findKeys ((=) '@') map |> Seq.find (fun p -> Map.containsKey p costs)
