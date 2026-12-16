@@ -27,8 +27,12 @@ module Parse =
 
     let condition =
         function
-        | Input.ParseRegex "acc < (.+)" [ v ] -> { wideRange with Max = int64 v - 1L }
-        | Input.ParseRegex "acc > (.+)" [ v ] -> { wideRange with Min = int64 v + 1L }
+        | Input.ParseRegex "acc < (.+)" [ v ] ->
+            { Min = System.Int64.MinValue
+              Max = int64 v - 1L }
+        | Input.ParseRegex "acc > (.+)" [ v ] ->
+            { Max = System.Int64.MaxValue
+              Min = int64 v + 1L }
         | s -> failwithf "Unable to parse condition: %s" s
 
     let instruction =
